@@ -1,0 +1,19 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u4": {
+			"base": "algebra",
+			"body": "",
+			"hp": 62,
+			"interval": 0.0,
+			"kind": "enemy",
+			"name": "冰原巡卫",
+			"pace": 74,
+			"power": 65,
+			"role": "guard",
+			"round": "frost",
+			"shield": 18
+		}
+	},
+	"root": "@u4"
+}

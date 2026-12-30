@@ -1,0 +1,198 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u1": {
+			"base": "soda",
+			"body": "",
+			"damage": 48,
+			"gate": 1.5,
+			"gravity": 100,
+			"initial": 6,
+			"kind": "ammo",
+			"limit": 3,
+			"name": "潮声弹",
+			"radius": 14,
+			"refill": 3.0,
+			"speed": 116,
+			"supply": "stock"
+		},
+		"@u2": {
+			"enemies": [
+				"boss"
+			],
+			"goal": "battle",
+			"kind": "stage",
+			"map": "neon",
+			"name": "午夜拦截",
+			"seed": 818,
+			"surface": []
+		},
+		"@u3": {
+			"body": "",
+			"cap": 2,
+			"effect": "hull",
+			"icon": "anchor",
+			"kind": "upgrade",
+			"name": "船坞补强",
+			"value": 35
+		},
+		"@u4": {
+			"base": "algebra",
+			"body": "",
+			"hp": 62,
+			"interval": 0.0,
+			"kind": "enemy",
+			"name": "冰原巡卫",
+			"pace": 74,
+			"power": 65,
+			"role": "guard",
+			"round": "frost",
+			"shield": 18
+		},
+		"@u5": {
+			"enemies": [
+				"scout"
+			],
+			"goal": "cache",
+			"kind": "stage",
+			"map": "rain",
+			"name": "灯塔密信",
+			"seed": 818,
+			"surface": [
+				425.0,
+				431.0,
+				437.0,
+				443.0,
+				447.0,
+				451.0,
+				454.0,
+				456.0,
+				456.0,
+				455.0,
+				453.0,
+				450.0,
+				446.0,
+				441.0,
+				435.0,
+				429.0,
+				423.0,
+				417.0,
+				410.0,
+				404.0,
+				398.0,
+				392.0,
+				386.0,
+				379.0,
+				371.0,
+				361.0,
+				352.0,
+				342.0,
+				334.0,
+				328.0,
+				327.0,
+				330.0,
+				339.0,
+				352.0,
+				369.0,
+				386.0,
+				404.0,
+				419.0,
+				431.0,
+				440.0,
+				446.0,
+				448.0,
+				448.0,
+				446.0,
+				442.0,
+				437.0,
+				432.0,
+				426.0,
+				420.0,
+				414.0,
+				408.0,
+				403.0,
+				399.0,
+				396.0,
+				395.0,
+				394.0,
+				395.0,
+				397.0,
+				399.0,
+				404.0,
+				408.0,
+				414.0,
+				420.0,
+				426.0,
+				432.0
+			]
+		},
+		"@u6": {
+			"enemies": [
+				"@u4",
+				"drone"
+			],
+			"goal": "elite",
+			"kind": "stage",
+			"map": "ice",
+			"name": "雪线追兵",
+			"seed": 818,
+			"surface": []
+		},
+		"@u7": {
+			"ammo": [],
+			"drive": "tide",
+			"growth": 8,
+			"kind": "run",
+			"loop": "once",
+			"name": "雾港夜航",
+			"pilot": "@u8",
+			"stages": [
+				"@u5",
+				"@u6",
+				"@u2"
+			],
+			"upgrades": [
+				"@u9",
+				"@u3",
+				"repair",
+				"field_kit",
+				"feeder",
+				"overload",
+				"reflect"
+			]
+		},
+		"@u8": {
+			"ammo": [
+				"@u1",
+				"rapid",
+				"drill",
+				"pop"
+			],
+			"base": "algebra",
+			"body": "",
+			"frame": "medium",
+			"hp": 152,
+			"kind": "pilot",
+			"name": "星港领航员",
+			"portrait": "",
+			"power": 125,
+			"shield": 17,
+			"skills": [
+				"boost",
+				"shield",
+				"repair",
+				"aps"
+			]
+		},
+		"@u9": {
+			"body": "",
+			"cap": 2,
+			"effect": "fan",
+			"icon": "comet",
+			"kind": "upgrade",
+			"name": "两翼护航",
+			"value": 2
+		}
+	},
+	"root": "@u7"
+}

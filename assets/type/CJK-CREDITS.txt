@@ -1,0 +1,14 @@
+Body.otf and DisplaySans.otf
+Subsets of Noto Sans CJK SC Regular and Bold
+© 2014-2021 Adobe (http://www.adobe.com/).
+
+DisplaySerif.otf
+Subset of Noto Serif CJK SC Bold
+© 2017-2024 Adobe (http://www.adobe.com/).
+
+Noto CJK
+Copyright 2010-2012, Google Corporation
+https://github.com/notofonts/noto-cjk
+
+These subsets are distributed under the SIL Open Font License, Version 1.1.
+See OFL.txt for the full license. The fonts retain their OpenType notices.

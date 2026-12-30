@@ -1,0 +1,53 @@
+{
+  "format": "gt-kit-1",
+  "root": "@shift",
+  "items": {
+    "@shift": {
+      "kind": "run", "name": "替我守一班", "pilot": "@keeper", "drive": "tide",
+      "stages": ["@fuse", "@boat", "@tower"], "loop": "once", "growth": 6,
+      "upgrades": ["@spares", "@pump", "icelink", "reflect", "hit_boost", "field_kit"]
+    },
+    "@fuse": {
+      "kind": "stage", "name": "一号浮标不亮了", "map": "rain", "seed": 17108,
+      "enemies": ["@cutter"]
+    },
+    "@boat": {
+      "kind": "stage", "name": "有人在捞电缆", "map": "marsh", "seed": 17217,
+      "enemies": ["@cutter", "drone"]
+    },
+    "@tower": {
+      "kind": "stage", "name": "让灯再转一圈", "map": "ruins", "seed": 17312,
+      "enemies": ["@barge"]
+    },
+    "@keeper": {
+      "kind": "pilot", "name": "邱荻", "base": "chaos", "frame": "medium",
+      "hp": 139, "shield": 12, "ammo": ["@pumpgun", "@beacon", "frost", "drill", "pop"],
+      "skills": ["boost", "bridge", "shield", "repair"]
+    },
+    "@pumpgun": {
+      "kind": "ammo", "name": "救火水龙", "base": "soda",
+      "damage": 27, "radius": 11, "supply": "free", "gate": 1.6
+    },
+    "@beacon": {
+      "kind": "ammo", "name": "双闪浮标", "base": "chain", "speed": 103,
+      "damage": 37, "radius": 8, "gate": 2.8, "initial": 4, "limit": 2, "refill": 6
+    },
+    "@cutter": {
+      "kind": "enemy", "name": "剪线钳", "role": "scout", "base": "reverse", "round": "rapid",
+      "hp": 64, "shield": 0, "power": 58, "pace": 78, "interval": 3.2
+    },
+    "@barge": {
+      "kind": "enemy", "name": "拆船厂三号吊机", "role": "boss", "base": "debt",
+      "round": "anchor", "strike": "sandstar", "hp": 178, "shield": 14, "power": 71, "pace": 55, "interval": 4.7
+    },
+    "@spares": {
+      "kind": "upgrade", "name": "值班室的药箱", "effect": "heal", "value": 12, "cap": 2, "icon": "mist"
+    },
+    "@pump": {
+      "kind": "upgrade", "name": "换上备用泵", "effect": "skill", "value": 13, "cap": 2, "icon": "geyser"
+    },
+    "@crew": {
+      "kind": "pool", "name": "值夜签到簿", "roster": ["@keeper", "change", "kugong"], "chance": 60
+    }
+  }
+}

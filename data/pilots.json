@@ -1,0 +1,6588 @@
+{
+  "version": 1,
+  "count": 105,
+  "items": [
+    {
+      "id": "kugong",
+      "name": "零号女武神·赛琳",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "准点号",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "港务舰队裁决官",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 1671822000
+      },
+      "signature_shell": "checksum",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "checksum",
+        "ribbon",
+        "strobe"
+      ],
+      "exclusive_weapon_id": "ex_kugong",
+      "built_in_signature": {
+        "id": "sig_kugong",
+        "pilotId": "kugong",
+        "name": "校时针",
+        "sim": "checksum",
+        "kind": "checksum",
+        "color": "#38bdf8",
+        "damage": 34,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "清砂",
+        "description": "铜表的长短针分居双轨，短针是弹头。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "念我签过的命令，别省了我的名字。",
+        "先别开灯。第二十七件小雨衣呢？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/kugong.webp",
+        "avatar": "res://assets/art/icons/kugong.webp"
+      },
+      "garage_note": "炮镜旁边也有一只钟，慢三分钟。赛琳换过四任整备员，没人敢把它拨快。"
+    },
+    {
+      "id": "algebra",
+      "name": "秘库掌钥人·奥菲莉亚",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "借书证",
+      "color": "#a855f7",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "圣庭星图馆馆长",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 4281979399
+      },
+      "signature_shell": "homing",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "homing",
+        "foam",
+        "pixel"
+      ],
+      "exclusive_weapon_id": "ex_algebra",
+      "built_in_signature": {
+        "id": "sig_algebra",
+        "pilotId": "algebra",
+        "name": "秘库借读证",
+        "sim": "homing",
+        "kind": "homing",
+        "color": "#a855f7",
+        "damage": 28,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "追踪",
+        "description": "黄铜借书夹衔一颗小星，追踪时按页码翻动。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这本只剩一册。拿去吧，记得给我讲结局。",
+        "赛琳，再数一遍。借书证有二十七张。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/algebra.webp",
+        "avatar": "res://assets/art/icons/algebra.webp"
+      },
+      "garage_note": "车牌背面盖满了日期章。星图馆的规矩，馆里的东西开出去一天也要办外借。"
+    },
+    {
+      "id": "chaos",
+      "name": "电台夜猫·薇拉",
+      "tier": "legendary",
+      "sex": "女",
+      "vehicle": "空频",
+      "color": "#06b6d4",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "夜间节目主持人",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 1303382207
+      },
+      "signature_shell": "cluster",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "cluster",
+        "soda",
+        "petals"
+      ],
+      "exclusive_weapon_id": "ex_chaos",
+      "built_in_signature": {
+        "id": "sig_chaos",
+        "pilotId": "chaos",
+        "name": "盗版星星",
+        "sim": "cluster",
+        "kind": "cluster",
+        "color": "#06b6d4",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "落地集束",
+        "description": "首弹是贴满撕痕的磁带，开盒才分出子弹。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "点歌可以。查我住址的排到明天。",
+        "东街西街各一家。嘘，听间奏。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/chaos.webp",
+        "avatar": "res://assets/art/icons/chaos.webp"
+      },
+      "garage_note": "每次点火，附近的收音机都能听见她清嗓子。有人专门录了十二版，寄来点播。"
+    },
+    {
+      "id": "change",
+      "name": "老蓝的搭档·邵敏",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "返修二号",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "机库整备长",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 1922892221
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "gum",
+        "star"
+      ],
+      "exclusive_weapon_id": "ex_change",
+      "built_in_signature": {
+        "id": "sig_change",
+        "pilotId": "change",
+        "name": "蓝柄扳手",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#38bdf8",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "老蓝的扳口夹一根细针，松口就射。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "车能跑。你先把借走的东西还我。",
+        "扳手够着了。你那儿有拖绳吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/change.webp",
+        "avatar": "res://assets/art/icons/change.webp"
+      },
+      "alias": "艾琳",
+      "garage_note": "一号送去返修，捎回来的零件够装一台二号。一号还在等零件。"
+    },
+    {
+      "id": "reverse",
+      "name": "倒着过线·橘子",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "三花一块白",
+      "color": "#fb923c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街区甩尾车手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 558918661
+      },
+      "signature_shell": "roller",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "roller",
+        "gum",
+        "confetti"
+      ],
+      "exclusive_weapon_id": "ex_reverse",
+      "built_in_signature": {
+        "id": "sig_reverse",
+        "pilotId": "reverse",
+        "name": "爪印三号",
+        "sim": "roller",
+        "kind": "roller",
+        "color": "#fb923c",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "滚坡",
+        "description": "挂在钥匙环上的小钢轮，脱手就顺坡走。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "先按快门，我倒着回来接你。",
+        "这块是绒绒补的，敢刮一个试试。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/reverse.webp",
+        "avatar": "res://assets/art/icons/reverse.webp"
+      },
+      "garage_note": "车头那一小块白漆比别处厚得多。每回洗车，橘子都先把它用毛巾捂住。"
+    },
+    {
+      "id": "late",
+      "name": "空手预言家·芙洛",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "倒数第二粒",
+      "color": "#a855f7",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "时砂室占卜师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 2195410209
+      },
+      "signature_shell": "garden",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "garden",
+        "foam",
+        "mist"
+      ],
+      "exclusive_weapon_id": "ex_late",
+      "built_in_signature": {
+        "id": "sig_late",
+        "pilotId": "late",
+        "name": "慢一粒",
+        "sim": "bloom",
+        "kind": "bloom",
+        "color": "#a855f7",
+        "damage": 29,
+        "radius": 10,
+        "ammo": 3,
+        "tag": "大坑塑形",
+        "description": "沙漏底座里藏着一朵干蒲公英，拔塞便散开。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "礼物先别拆。让我练练怎么吃惊。",
+        "那孩子画满一面了。背面……也满了。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/late.webp",
+        "avatar": "res://assets/art/icons/late.webp"
+      },
+      "alias": "伊蕾娜",
+      "garage_note": "倒数第二粒落下时，她会猛踩一脚油门。最后一粒会被颠回沙漏上层。"
+    },
+    {
+      "id": "tofu",
+      "name": "山门一杆枪·陆亭",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "请下车",
+      "color": "#ef4444",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "太虚知客",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 1012765801
+      },
+      "signature_shell": "bunker",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "bunker",
+        "confetti",
+        "kite"
+      ],
+      "exclusive_weapon_id": "ex_tofu",
+      "built_in_signature": {
+        "id": "sig_tofu",
+        "pilotId": "tofu",
+        "name": "叩山门",
+        "sim": "bunker",
+        "kind": "bunker",
+        "color": "#ef4444",
+        "damage": 32,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "破岩钻地",
+        "description": "枪尖外有一只会缩短的钻套，尾部挂着木门牌。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "报上名来！……铁勺师傅？今天什么馅？",
+        "六十条腿！铁师傅，扶住那头！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/tofu.webp",
+        "avatar": "res://assets/art/icons/tofu.webp"
+      },
+      "alias": "陆星河",
+      "garage_note": "访客以为车头写的是告示，常常主动交来行李。陆亭只好在两头各补一个书名号。"
+    },
+    {
+      "id": "frog",
+      "name": "第十三任团长·加兰",
+      "tier": "legendary",
+      "sex": "男",
+      "vehicle": "雨棚",
+      "color": "#eab308",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "港区骑士团长",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 2613938663
+      },
+      "signature_shell": "mist",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "mist",
+        "foam",
+        "kite"
+      ],
+      "exclusive_weapon_id": "ex_frog",
+      "built_in_signature": {
+        "id": "sig_frog",
+        "pilotId": "frog",
+        "name": "归队哨",
+        "sim": "mist",
+        "kind": "mist",
+        "color": "#eab308",
+        "damage": 24,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "回血",
+        "description": "旧骑枪杆内藏雾管，吹哨时散出低低一圈白气。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "姓名，来意。还有，你口袋里是不是漏着螺丝？",
+        "笔迹很眼熟。副官，你去买点瓦。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/frog.webp",
+        "avatar": "res://assets/art/icons/frog.webp"
+      },
+      "alias": "加拉哈德",
+      "garage_note": "下雨天别急着倒车。加兰绕车一圈，确认底下没猫才肯发动。"
+    },
+    {
+      "id": "debt",
+      "name": "盲装老手·老秦",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "饭盒",
+      "color": "#991b1b",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "装填班长",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2480421340
+      },
+      "signature_shell": "soap",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "soap",
+        "soda",
+        "strobe"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_debt",
+        "pilotId": "debt",
+        "name": "借条泡泡",
+        "sim": "soap",
+        "kind": "soap",
+        "color": "#991b1b",
+        "damage": 23,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "大水",
+        "description": "饭盒盖当泡环，泡里浮着一张油渍借条。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "箱盖随你换。你蒙我的眼睛做什么？",
+        "周工，你吃饭把箱子哪面朝上？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/debt.webp",
+        "avatar": "res://assets/art/icons/debt.webp"
+      },
+      "garage_note": "仪表台上的凹槽跟食堂那批铝盒一样大。后来食堂换成圆碗，老秦把车开去交涉了一趟。"
+    },
+    {
+      "id": "guitar",
+      "name": "低音铺老板·蒲叔",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "楼下小点声",
+      "color": "#d97706",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街头乐队贝斯手",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2938588943
+      },
+      "signature_shell": "foamstack",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "foamstack",
+        "garden",
+        "soda"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_guitar",
+        "pilotId": "guitar",
+        "name": "低音台阶",
+        "sim": "foamstack",
+        "kind": "foamstack",
+        "color": "#d97706",
+        "damage": 23,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "高坡",
+        "description": "琴弦扫出泡沫台阶，逐级亮起蓝色踏板灯。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "跑调就跑调，别跑出我这两拍。",
+        "还要加吗？你瞧碗沿那道缝。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/guitar.webp",
+        "avatar": "res://assets/art/icons/guitar.webp"
+      },
+      "alias": "大壮",
+      "garage_note": "车名取自楼上的纸条。蒲叔把原件裱在音箱背后，连那三个叹号也一并留着。"
+    },
+    {
+      "id": "refill",
+      "name": "听诊车手·卡拉",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "咳两声",
+      "color": "#d97706",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "重工柴油机师",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 596355729
+      },
+      "signature_shell": "raincloud",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "raincloud",
+        "soda",
+        "petals"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_refill",
+        "pilotId": "refill",
+        "name": "粉笔云",
+        "sim": "raincloud",
+        "kind": "raincloud",
+        "color": "#d97706",
+        "damage": 24,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "沿途雨",
+        "description": "管钳柄的粉笔绳放出一小朵跟着车走的雨云。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "停。你别说话，让发动机把这句说完。",
+        "老贺，先别学！管子里还在吹呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/refill.webp",
+        "avatar": "res://assets/art/icons/refill.webp"
+      },
+      "garage_note": "老柴油机点火时咳两声。偶尔只响一声，卡拉就伸出手去等学徒递扳手。"
+    },
+    {
+      "id": "read",
+      "name": "申诉常客·许铮",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "卡尺",
+      "color": "#0ea5e9",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "磁轨校准员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3470762949
+      },
+      "signature_shell": "strobe",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "strobe",
+        "kite",
+        "pixel"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_read",
+        "pilotId": "read",
+        "name": "半格",
+        "sim": "flash",
+        "kind": "flash",
+        "color": "#0ea5e9",
+        "damage": 32,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "击退",
+        "description": "青框尺横过镜片，快门只照亮半格。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "误差是有的。能把你那把尺借我吗？",
+        "别对着图框。把折痕叠上去。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/read.webp",
+        "avatar": "res://assets/art/icons/read.webp"
+      },
+      "alias": "林澈",
+      "garage_note": "请别扶着炮管上车。许铮量过，上一位记者把它按低了半毫米。"
+    },
+    {
+      "id": "bento",
+      "name": "开饭前一焊·贺师傅",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "筷子架",
+      "color": "#f59e0b",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "履带焊工",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2208484879
+      },
+      "signature_shell": "inferno",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "inferno",
+        "gum",
+        "sandstar"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_bento",
+        "pilotId": "bento",
+        "name": "三朵焊花",
+        "sim": "inferno",
+        "kind": "inferno",
+        "color": "#f59e0b",
+        "damage": 12,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "三连火雨",
+        "description": "焊帽翻下，三滴焊花沿折线逐次落地。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "退半步，别把你那点小胡子燎着。",
+        "端远点儿！这边还得试车呢！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/bento.webp",
+        "avatar": "res://assets/art/icons/bento.webp"
+      },
+      "alias": "火哥",
+      "garage_note": "炮管旁并排焊了两只螺帽。午饭时把筷子横在上面，刚好能空出双手摘手套。"
+    },
+    {
+      "id": "chores",
+      "name": "百雀坊主·叶小棠",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "归巢",
+      "color": "#d97706",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "木作机关师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3637646499
+      },
+      "signature_shell": "soap",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "soap",
+        "garden",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_chores",
+        "pilotId": "chores",
+        "name": "木雀归巢",
+        "sim": "soap",
+        "kind": "soap",
+        "color": "#d97706",
+        "damage": 23,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "大水",
+        "description": "铜铃吹出大泡，泡内浮着木雀的一根绒羽。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你枕头会打鸣？那是我的雀！",
+        "小声点！她还剩一分钟呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/chores.webp",
+        "avatar": "res://assets/art/icons/chores.webp"
+      },
+      "garage_note": "停进车库先等一等。收起天线前，要把睡在上头的木雀一只只摘下来。"
+    },
+    {
+      "id": "duvet",
+      "name": "六分钟午休·绒绒",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "别按喇叭",
+      "color": "#fb923c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "悬挂修理师",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 977063533
+      },
+      "signature_shell": "glitter",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "glitter",
+        "gum",
+        "star"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_duvet",
+        "pilotId": "duvet",
+        "name": "午后六分钟",
+        "sim": "glitter",
+        "kind": "glitter",
+        "color": "#fb923c",
+        "damage": 8,
+        "radius": 4,
+        "ammo": 2,
+        "tag": "五连散",
+        "description": "软枕的滚边脱线，撒出一扇碎亮的星屑。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "叫醒我的活儿另收费。叫醒它们也算。",
+        "小扳手用完放回去。我还差一分钟。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/duvet.webp",
+        "avatar": "res://assets/art/icons/duvet.webp"
+      },
+      "garage_note": "喇叭坏了很久。绒绒倒是接了根线，按下去能把驾驶座再放倒一格。"
+    },
+    {
+      "id": "wind",
+      "name": "风的代笔·菲娜",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "纸尾巴",
+      "color": "#a78bfa",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "圣庭风图师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 336916743
+      },
+      "signature_shell": "kite",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "kite",
+        "garden",
+        "mist"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_wind",
+        "pilotId": "wind",
+        "name": "风的笔迹",
+        "sim": "lift",
+        "kind": "lift",
+        "color": "#a78bfa",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "飘浮",
+        "description": "羽笔升成一只小风筝，尾带在云上落款。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "今天这阵风有点怯场。你背过身试试。",
+        "风借我一下。别拔旗！看旗尾的泥。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/wind.webp",
+        "avatar": "res://assets/art/icons/wind.webp"
+      },
+      "garage_note": "「消耗品，单价两角，用量视风力而定。」报销单后粘着半条被扯烂的车尾彩纸。"
+    },
+    {
+      "id": "assistant",
+      "name": "七号话筒·希娅",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "复诵七号",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "舰队通讯官",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3007765287
+      },
+      "signature_shell": "star",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "star",
+        "ribbon",
+        "pixel"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_assistant",
+        "pilotId": "assistant",
+        "name": "请再说一遍",
+        "sim": "split",
+        "kind": "split",
+        "color": "#38bdf8",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "空中分裂",
+        "description": "双棱镜里夹着两张手卡，分光时左右各翻一页。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我听见了。刚才那句，敢不敢在全港再说一次？",
+        "七号话筒开着。赛琳，你试试？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/assistant.webp",
+        "avatar": "res://assets/art/icons/assistant.webp"
+      },
+      "garage_note": "左踏板旁藏着七号话筒的开关。赛前先试刹车，再对着看台报自己的名字。"
+    },
+    {
+      "id": "tea",
+      "name": "山亭末座·阿茗",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "随车茶房",
+      "color": "#10b981",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山门茶房掌柜",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3020023337
+      },
+      "signature_shell": "soda",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "soda",
+        "garden",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_tea",
+        "pilotId": "tea",
+        "name": "温杯",
+        "sim": "fizz",
+        "kind": "fizz",
+        "color": "#10b981",
+        "damage": 28,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "留水",
+        "description": "茶托弹出一颗青瓷泡，破裂时杯盖轻颤。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "劳驾再弹一遍。刚才那壶开得正好。",
+        "刚才那一段，能不能再弹一壶茶的工夫？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/tea.webp",
+        "avatar": "res://assets/art/icons/tea.webp"
+      },
+      "garage_note": "茶房的杯子在车上走得比茶客多。下山一趟，发动机的热气刚好烘干一整筐。"
+    },
+    {
+      "id": "clause",
+      "name": "退件窗口·石蕙",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "存根",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "航图保管员",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 31809064
+      },
+      "signature_shell": "foam",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "foam",
+        "ribbon",
+        "strobe"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_clause",
+        "pilotId": "clause",
+        "name": "退件章",
+        "sim": "foam",
+        "kind": "foam",
+        "color": "#38bdf8",
+        "damage": 26,
+        "radius": 5,
+        "ammo": 3,
+        "tag": "造坡",
+        "description": "印泥弹落地，撑出一块带日期的泡沫砖。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "先别道歉。你把图摊开，我看看有几处。",
+        "等会儿。这圈旁边怎么写着日期？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/clause.webp",
+        "avatar": "res://assets/art/icons/clause.webp"
+      },
+      "alias": "米娅",
+      "garage_note": "每卷地图配一张小票，插进仪表台的缝里。石蕙把它们管叫挡风帘。"
+    },
+    {
+      "id": "peanut",
+      "name": "三号床房东·榛果",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "一颗不少",
+      "color": "#d97706",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "橡果仓库保管员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2396876944
+      },
+      "signature_shell": "petals",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "petals",
+        "soda",
+        "glitter"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_peanut",
+        "pilotId": "peanut",
+        "name": "螺母开花",
+        "sim": "scatter",
+        "kind": "scatter",
+        "color": "#d97706",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 3,
+        "tag": "三连散",
+        "description": "六角螺母松开，花瓣各有自己的小编号。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "少一枚垫圈。谁都别动，尤其是你，团长。",
+        "团长，抬脚。另一只！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/peanut.webp",
+        "avatar": "res://assets/art/icons/peanut.webp"
+      },
+      "garage_note": "「随车四颗螺母，三只铃铛，一人。还车时照单点收。」落款处按了枚小爪印。"
+    },
+    {
+      "id": "key",
+      "name": "催书人·妮可",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "书衣",
+      "color": "#a855f7",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "借阅台管理员",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1746258028
+      },
+      "signature_shell": "marble",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "marble",
+        "star",
+        "kite"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_key",
+        "pilotId": "key",
+        "name": "书签弹珠",
+        "sim": "marble",
+        "kind": "marble",
+        "color": "#a855f7",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "二连跳",
+        "description": "书签丝带抖落玻璃珠，珠内卷着一页小字。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "还书日期？你在上面画了个靶心。",
+        "等等，书脊里硌着什么。借把小刀。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/key.webp",
+        "avatar": "res://assets/art/icons/key.webp"
+      },
+      "garage_note": "车门外面包了本旧书的封皮。烫金书名，第三卷《如何安静地穿过街市》。",
+      "former_name": "逾期追讨人·妮可"
+    },
+    {
+      "id": "eye",
+      "name": "夜班哨·托比",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "胖鸽子",
+      "color": "#0284c7",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "港区雷达值班员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2343103770
+      },
+      "signature_shell": "pixel",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "pixel",
+        "foam",
+        "mirror"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_eye",
+        "pilotId": "eye",
+        "name": "第三盏亮点",
+        "sim": "spark",
+        "kind": "spark",
+        "color": "#0284c7",
+        "damage": 31,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "水电联动",
+        "description": "鸽脚环扣在雷达笔上，笔尖逐点亮起。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "塔台呼叫馋嘴。听见就把灯闪两下。",
+        "嘘。再让它响一声，我听听在哪儿。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/eye.webp",
+        "avatar": "res://assets/art/icons/eye.webp"
+      },
+      "garage_note": "天线顶上歇过一只胖鸽子，发车也没走。托比至今给它留着那块防滑垫。"
+    },
+    {
+      "id": "beat",
+      "name": "抢半拍·阿柴",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "开水壶",
+      "color": "#f59e0b",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街头乐队鼓手",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2421315013
+      },
+      "signature_shell": "gum",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "gum",
+        "star",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_beat",
+        "pilotId": "beat",
+        "name": "第四拍",
+        "sim": "bounce",
+        "kind": "bounce",
+        "color": "#f59e0b",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "反弹",
+        "description": "鼓槌尖的弹力球撞一下木板，耳朵跟着一跳。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "三、四！……哎，你们还数着二呢？",
+        "别催。我等那壶水开呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/beat.webp",
+        "avatar": "res://assets/art/icons/beat.webp"
+      },
+      "garage_note": "水箱盖会打个尖。早餐摊听见这声，就该往锅里下第二批馄饨了。",
+      "former_name": "抢拍常客·阿柴"
+    },
+    {
+      "id": "first",
+      "name": "新来的先生·青芽",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "剩一节",
+      "color": "#22c55e",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山门引路弟子",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1216469057
+      },
+      "signature_shell": "sandstar",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sandstar",
+        "garden",
+        "soda"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_first",
+        "pilotId": "first",
+        "name": "竹节糖",
+        "sim": "sandstar",
+        "kind": "sandstar",
+        "color": "#22c55e",
+        "damage": 26,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "填沙",
+        "description": "竹节裂开，砂粒在坡脚堆成软垫。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "师父，剑主刚才叫我什么？您再学一遍。",
+        "菲娜！借我一阵逆风，刹不住啦！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/first.webp",
+        "avatar": "res://assets/art/icons/first.webp"
+      },
+      "garage_note": "入门那年，青芽把糖藏在竹筒里，分到山顶只剩一节。如今那一节做了排挡头。"
+    },
+    {
+      "id": "meat",
+      "name": "收锅队长·铁勺",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "先吃饭",
+      "color": "#b45309",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "重工炊事班长",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2296252082
+      },
+      "signature_shell": "shotgun",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "shotgun",
+        "gum",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_meat",
+        "pilotId": "meat",
+        "name": "开饭铃",
+        "sim": "shotgun",
+        "kind": "shotgun",
+        "color": "#b45309",
+        "damage": 6,
+        "radius": 4,
+        "ammo": 2,
+        "tag": "七连霰弹",
+        "description": "锅盖掀开，扇面小弹一齐敲在铁铲背上。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "不要葱的，千万别跟要两碗的站一块儿。",
+        "不要葱的举手！两碗的举两只！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/meat.webp",
+        "avatar": "res://assets/art/icons/meat.webp"
+      },
+      "alias": "大铁",
+      "garage_note": "打头那辆车挂上这块牌子，整条队伍就都知道了，今天先去食堂报到。"
+    },
+    {
+      "id": "material",
+      "name": "弯道描图员·露西",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "副驾驶",
+      "color": "#64748b",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "车架制图师",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3538210912
+      },
+      "signature_shell": "ribbon",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "ribbon",
+        "strobe",
+        "sandstar"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_material",
+        "pilotId": "material",
+        "name": "量弯尺",
+        "sim": "burrow",
+        "kind": "burrow",
+        "color": "#64748b",
+        "damage": 31,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "钻土",
+        "description": "钻缎带是一截活软尺，转弯处留红色刻度。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "再滑一趟好不好？这回，我想坐你旁边。",
+        "慢点……刚才那道线别擦！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/material.webp",
+        "avatar": "res://assets/art/icons/material.webp"
+      },
+      "garage_note": "弯道描图得有人开车。露西的驾驶座借过十九个人，自己的那把椅子却钉死在了右边。"
+    },
+    {
+      "id": "parent",
+      "name": "黄帽点名官·老周",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "一个不落",
+      "color": "#eab308",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "厂区安全督导",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3939368189
+      },
+      "signature_shell": "strobe",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "strobe",
+        "kite",
+        "mist"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_parent",
+        "pilotId": "parent",
+        "name": "慢门留影",
+        "sim": "flash",
+        "kind": "flash",
+        "color": "#eab308",
+        "damage": 32,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "击退",
+        "description": "合照夹板合起，慢快门收住全队最后一道影。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "合影先等等。我还没数完人头。",
+        "老贺，把帽子摘了。往前排站。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/parent.webp",
+        "avatar": "res://assets/art/icons/parent.webp"
+      },
+      "garage_note": "车载相机的快门线一直拖到最后一排。老周替别人拍完合照，也能赶上补一张。"
+    },
+    {
+      "id": "lim_aegis",
+      "name": "南峰剑主·沈照庭",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "九归",
+      "color": "#ef4444",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "太虚山路图合撰人",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 3831487878
+      },
+      "signature_shell": "rail",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "rail",
+        "prism",
+        "sniper"
+      ],
+      "exclusive_weapon_id": "ex_lim_aegis",
+      "built_in_signature": {
+        "id": "sig_lim_aegis",
+        "pilotId": "lim_aegis",
+        "name": "一线天",
+        "sim": "rail",
+        "kind": "rail",
+        "color": "#ef4444",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "磁轨穿薄墙",
+        "description": "将第一柄竹剑的节纹刻在贯通束的剑脊上。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这一剑我使慢些。你盯着我的脚。",
+        "青芽先生，容我歇一歇。腿酸。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_aegis.webp",
+        "avatar": "res://assets/art/icons/lim_aegis.webp"
+      },
+      "alias": "沈清弦",
+      "garage_note": "有九道剑槽，只刻了八个编号。第九柄爱自己挑地方，有时一路跟在后头飞。"
+    },
+    {
+      "id": "lim_valkyrie",
+      "name": "九铺联名·阿绯",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "右转有灯",
+      "color": "#f97316",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街区签约车手",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 3201187312
+      },
+      "signature_shell": "geyser",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "geyser",
+        "vortex",
+        "acid"
+      ],
+      "exclusive_weapon_id": "ex_lim_valkyrie",
+      "built_in_signature": {
+        "id": "sig_lim_valkyrie",
+        "pilotId": "lim_valkyrie",
+        "name": "红灯右转",
+        "sim": "geyser",
+        "kind": "geyser",
+        "color": "#f97316",
+        "damage": 27,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "熔岩喷涌",
+        "description": "将一只开裂的红色信号灯嵌进轮毂，热泉从裂口上涌。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "说好举我灯牌的，怎么有一半在照路啊？",
+        "停电了？举高点，我看得见！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_valkyrie.webp",
+        "avatar": "res://assets/art/icons/lim_valkyrie.webp"
+      },
+      "alias": "绯夜",
+      "garage_note": "右转灯坏过一回，九家赞助商各寄来一只。现在她打个转向，半条街都跟着亮。"
+    },
+    {
+      "id": "lim_marshal",
+      "name": "旧炮元帅·马洛",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "七年老兵",
+      "color": "#dc2626",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "重工代表队领队",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 495422766
+      },
+      "signature_shell": "anchor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "anchor",
+        "ricochet3",
+        "shotgun"
+      ],
+      "exclusive_weapon_id": "ex_lim_marshal",
+      "built_in_signature": {
+        "id": "sig_lim_marshal",
+        "pilotId": "lim_marshal",
+        "name": "老伙计",
+        "sim": "anchor",
+        "kind": "anchor",
+        "color": "#dc2626",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "过顶急坠",
+        "description": "老式黄铜重锚，弹尾压着当年军报的一角。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "把神仙请上看台。近一点，他们老说我手上藏了法术。",
+        "头一炮是歪了。别快进，看第二炮。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_marshal.webp",
+        "avatar": "res://assets/art/icons/lim_marshal.webp"
+      },
+      "alias": "巴雷特",
+      "garage_note": "这门老炮比马洛早入队七年。领队喊集合，他总把它推到自己前面。"
+    },
+    {
+      "id": "lim_whale",
+      "name": "临时住户·九号",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "单人间",
+      "color": "#22d3ee",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "轨道主脑分机",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 362217495
+      },
+      "signature_shell": "meteor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "meteor",
+        "airburst",
+        "vortex"
+      ],
+      "exclusive_weapon_id": "ex_lim_whale",
+      "built_in_signature": {
+        "id": "sig_lim_whale",
+        "pilotId": "lim_whale",
+        "name": "第三行",
+        "sim": "meteor",
+        "kind": "meteor",
+        "color": "#22d3ee",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "天降三陨",
+        "description": "三根算针投下微型星核，末针总慢一瞬。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我试着做了一次梦。醒来多出了一笔停泊费。",
+        "如果我半夜出故障，能叫醒你吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_whale.webp",
+        "avatar": "res://assets/art/icons/lim_whale.webp"
+      },
+      "alias": "奥利安",
+      "garage_note": "窗帘是希娅教他缝的。他把正反两面都绣上门牌，想在屋里也看得见。"
+    },
+    {
+      "id": "lim_pity",
+      "name": "守冬人·温黛",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "小寒",
+      "color": "#c084fc",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "北塔封冰师",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 3534401838
+      },
+      "signature_shell": "prism",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "prism",
+        "homing",
+        "chain"
+      ],
+      "exclusive_weapon_id": "ex_lim_pity",
+      "built_in_signature": {
+        "id": "sig_lim_pity",
+        "pilotId": "lim_pity",
+        "name": "缺一角的月亮",
+        "sim": "prism",
+        "kind": "prism",
+        "color": "#c084fc",
+        "damage": 12,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三道棱光",
+        "description": "月相耳环复制为三枚大小不同的冰棱。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "今年的第一场雪，你约了谁？",
+        "别浇！给我念念，它想去哪儿？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_pity.webp",
+        "avatar": "res://assets/art/icons/lim_pity.webp"
+      },
+      "alias": "瑟蕾娜",
+      "garage_note": "每到小寒，温黛都让车在塔下露宿一晚。早上能从引擎盖揭下一张完整的霜花。"
+    },
+    {
+      "id": "lim_checkin",
+      "name": "百工祖师·墨三省",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "明日改",
+      "color": "#f59e0b",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "百雀坊开山匠人",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 2212911333
+      },
+      "signature_shell": "boomerang",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "boomerang",
+        "phase",
+        "pad"
+      ],
+      "exclusive_weapon_id": "ex_lim_checkin",
+      "built_in_signature": {
+        "id": "sig_lim_checkin",
+        "pilotId": "lim_checkin",
+        "name": "不倒翁",
+        "sim": "boomerang",
+        "kind": "boomerang",
+        "color": "#f59e0b",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "回旋折返",
+        "description": "半圈旧浑天仪飞出去，回到袖口才成为整圆。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你让它再响一次。我方才听见了一个好主意。",
+        "正经图谱里没有？翻翻我那本饭账。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_checkin.webp",
+        "avatar": "res://assets/art/icons/lim_checkin.webp"
+      },
+      "alias": "墨衡",
+      "garage_note": "修理簿最新一页只写了「找螺丝」。往前翻一千页，还是这三个字。"
+    },
+    {
+      "id": "lim_dex",
+      "name": "银色压尾车·索北",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "收队灯",
+      "color": "#fb923c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "夜赛收队员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 1394580575
+      },
+      "signature_shell": "chain",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "chain",
+        "vortex",
+        "cluster"
+      ],
+      "exclusive_weapon_id": "ex_lim_dex",
+      "built_in_signature": {
+        "id": "sig_lim_dex",
+        "pilotId": "lim_dex",
+        "name": "银牙接力棒",
+        "sim": "chain",
+        "kind": "chain",
+        "color": "#fb923c",
+        "damage": 29,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "连锁跳电",
+        "description": "双爪相碰，电弧从掌根传到下一副接力爪。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "头车走吧。最后那辆跟我。",
+        "还剩咱俩呢。敢跟我赌这只杯吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_dex.webp",
+        "avatar": "res://assets/art/icons/lim_dex.webp"
+      },
+      "alias": "雷狼",
+      "garage_note": "夜赛有一对灯永远不往前照。索北瞧着后视镜，等拖绳尽头最后一辆车也亮起了灯，才肯收队。"
+    },
+    {
+      "id": "lim_endless",
+      "name": "压场主唱·琼姐",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "再来一首",
+      "color": "#ef4444",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "夜班乐队领队",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 1351381114
+      },
+      "signature_shell": "airburst",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "airburst",
+        "flare",
+        "meteor"
+      ],
+      "exclusive_weapon_id": "ex_lim_endless",
+      "built_in_signature": {
+        "id": "sig_lim_endless",
+        "pilotId": "lim_endless",
+        "name": "开场爆音",
+        "sim": "airburst",
+        "kind": "airburst",
+        "color": "#ef4444",
+        "damage": 10,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "过顶空爆",
+        "description": "一对倒置的舞台喇叭，空爆时先亮一圈红灯。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "前排把耳罩戴上。最后一排，过来点。",
+        "老邱？你先关小点火，听得见吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/lim_endless.webp",
+        "avatar": "res://assets/art/icons/lim_endless.webp"
+      },
+      "alias": "蕾娜",
+      "garage_note": "观众在车门上写歌名，写满一面琼姐就把车掉个头。右门攒得最多的是情歌。"
+    },
+    {
+      "id": "std_star",
+      "name": "末席舰长·罗威",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "第二杯",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "极光号舰长",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 3687348571
+      },
+      "signature_shell": "rail",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "rail",
+        "prism",
+        "emp"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_std_star",
+        "pilotId": "std_star",
+        "name": "极光号的下午茶",
+        "sim": "rail",
+        "kind": "rail",
+        "color": "#38bdf8",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "磁轨穿薄墙",
+        "description": "热茶杯架兼作水平仪，杯碟嵌入贯通轨道。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "哪位愿意把坏消息说完？茶还烫。",
+        "手别往舵上伸……我说我自己。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/std_star.webp",
+        "avatar": "res://assets/art/icons/std_star.webp"
+      },
+      "alias": "塞巴斯蒂安",
+      "garage_note": "仪表台下有两只杯托。一只常年是湿的，另一只只在有人来见习时才拆封。"
+    },
+    {
+      "id": "std_magic",
+      "name": "留饭的祭司·玛侬",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "第四只碗",
+      "color": "#c084fc",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "礼拜堂司膳长",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 800766130
+      },
+      "signature_shell": "prism",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "prism",
+        "frost",
+        "mist"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_std_magic",
+        "pilotId": "std_magic",
+        "name": "三人份的晨光",
+        "sim": "prism",
+        "kind": "prism",
+        "color": "#c084fc",
+        "damage": 12,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三道棱光",
+        "description": "带三道杯沿的金色圣杯，杯脚与炮座同轴。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "请把盾放在门外。上次那面压坏两张椅子。",
+        "还有谁？我给她留个靠炉子的座。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/std_magic.webp",
+        "avatar": "res://assets/art/icons/std_magic.webp"
+      },
+      "alias": "奥罗拉",
+      "garage_note": "有个孩子说它倒扣过来像一只碗。次日车头就添了两朵蓝花，和饭桌上那套一样。"
+    },
+    {
+      "id": "std_xian",
+      "name": "北峰剑主·谢岐",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "折回",
+      "color": "#60a5fa",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "太虚山路图合撰人",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 1287326603
+      },
+      "signature_shell": "phase",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "phase",
+        "meteor",
+        "boomerang"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_std_xian",
+        "pilotId": "std_xian",
+        "name": "过雪无痕",
+        "sim": "phase",
+        "kind": "phase",
+        "color": "#60a5fa",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "穿墙幽灵",
+        "description": "黑鞘古剑平置在炮座，剑格挂一截麻绳。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "知道了，石午。笔给我，我把手伸出来。",
+        "那头没脚印？坏了，他们还等着呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/std_xian.webp",
+        "avatar": "res://assets/art/icons/std_xian.webp"
+      },
+      "alias": "谢无咎",
+      "garage_note": "山腰拐弯处有块大石写着「折回」。谢岐路过时，总要把车停在下面比一比字迹。"
+    },
+    {
+      "id": "std_wild",
+      "name": "九条腰带·雷师傅",
+      "tier": "limited",
+      "sex": "男",
+      "vehicle": "第八秒",
+      "color": "#f97316",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "南街拳馆馆主",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 17952275
+      },
+      "signature_shell": "anchor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "anchor",
+        "pad",
+        "chain"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_std_wild",
+        "pilotId": "std_wild",
+        "name": "白虎读秒",
+        "sim": "anchor",
+        "kind": "anchor",
+        "color": "#f97316",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "过顶急坠",
+        "description": "将退役的擂台铜铃倒扣在液压拳套上。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "数到八叫我。今天我先坐一会儿。",
+        "钥匙拿稳。你上去，我在这儿喊。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/std_wild.webp",
+        "avatar": "res://assets/art/icons/std_wild.webp"
+      },
+      "alias": "雷猛",
+      "garage_note": "打满一局，先别开门。雷师傅坐在车里数到八，等气喘匀了再朝孩子们笑。"
+    },
+    {
+      "id": "std_iron",
+      "name": "顶班女爵·斐南",
+      "tier": "limited",
+      "sex": "女",
+      "vehicle": "勤务一号",
+      "color": "#dc2626",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "十七厂业主",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 8,
+        "aim": 4,
+        "dmg": 4,
+        "styleSeed": 1179141025
+      },
+      "signature_shell": "drill",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "drill",
+        "geyser",
+        "acid"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_std_iron",
+        "pilotId": "std_iron",
+        "name": "黑岩继承权",
+        "sim": "drill",
+        "kind": "drill",
+        "color": "#dc2626",
+        "damage": 33,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "深层钻岩",
+        "description": "黑金双档钻头，换档拨片取自老打字机。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "您当然可以不签。现在换我来开价。",
+        "元帅，您当初第一炮，打哪儿去了？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/std_iron.webp",
+        "avatar": "res://assets/art/icons/std_iron.webp"
+      },
+      "alias": "伊莎贝拉",
+      "garage_note": "女爵把车号上的金漆刮了，补成工服一样的蓝。头一回下夜班，跟着工友转了三圈才找着车。"
+    },
+    {
+      "id": "leg_skyeye",
+      "name": "屋顶观鸟人·凯恩",
+      "tier": "legendary",
+      "sex": "男",
+      "vehicle": "长脚鹬",
+      "color": "#60a5fa",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "远测手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 3269017934
+      },
+      "signature_shell": "anchor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "anchor",
+        "strobe",
+        "bunker"
+      ],
+      "exclusive_weapon_id": "ex_leg_skyeye",
+      "built_in_signature": {
+        "id": "sig_leg_skyeye",
+        "pilotId": "leg_skyeye",
+        "name": "左眼铅垂线",
+        "sim": "anchor",
+        "kind": "anchor",
+        "color": "#60a5fa",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "过顶急坠",
+        "description": "铅坠悬在准镜左下方，落点与坠尖同线。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "借过。你肩上停了只鸟。",
+        "那只黑的……怎么还拴了根线？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_skyeye.webp",
+        "avatar": "res://assets/art/icons/leg_skyeye.webp"
+      },
+      "garage_note": "两根细长的测距杆收起来像鸟腿。真鹬在砾滩上跟了它半个下午。"
+    },
+    {
+      "id": "leg_reddrake",
+      "name": "屋顶首席·伊芙",
+      "tier": "legendary",
+      "sex": "女",
+      "vehicle": "天窗",
+      "color": "#f43f5e",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "剧院登场设计师",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 999342542
+      },
+      "signature_shell": "pad",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "pad",
+        "ricochet3",
+        "spring"
+      ],
+      "exclusive_weapon_id": "ex_leg_reddrake",
+      "built_in_signature": {
+        "id": "sig_leg_reddrake",
+        "pilotId": "leg_reddrake",
+        "name": "龙的乳牙",
+        "sim": "pad",
+        "kind": "pad",
+        "color": "#f43f5e",
+        "damage": 22,
+        "radius": 8,
+        "ammo": 3,
+        "tag": "弹飞自保",
+        "description": "把幼年换下的龙牙嵌进有弹性的皮护套。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "别叫我喷个火看看。你给我唱一首看看？",
+        "佩里，你那卷尺够量到天窗吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_reddrake.webp",
+        "avatar": "res://assets/art/icons/leg_reddrake.webp"
+      },
+      "garage_note": "舱盖往上多抬了一掌。伊芙现在可以戴着全套头饰进场，不必排练低头。"
+    },
+    {
+      "id": "leg_cinnabar",
+      "name": "袖里藏纸·苏练",
+      "tier": "legendary",
+      "sex": "女",
+      "vehicle": "逢考必摸",
+      "color": "#dc2626",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "符堂授课长老",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 1988353859
+      },
+      "signature_shell": "frost",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "frost",
+        "rail",
+        "prism"
+      ],
+      "exclusive_weapon_id": "ex_leg_cinnabar",
+      "built_in_signature": {
+        "id": "sig_leg_cinnabar",
+        "pilotId": "leg_cinnabar",
+        "name": "朱点",
+        "sim": "frost",
+        "kind": "frost",
+        "color": "#dc2626",
+        "damage": 25,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "冰壳减速",
+        "description": "朱砂印按住一张霜符，落地便将纸面冻硬。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "别急着跪。把那张写坏的给我看看。",
+        "哦。这张……是从我袖子里掉的。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_cinnabar.webp",
+        "avatar": "res://assets/art/icons/leg_cinnabar.webp"
+      },
+      "alias": "苏灵音",
+      "garage_note": "车门正中有个朱砂点，符堂弟子摸一摸才进考场。积了十几年，比一粒扣子还厚。"
+    },
+    {
+      "id": "leg_elixir",
+      "name": "九转炉主·顾文火",
+      "tier": "legendary",
+      "sex": "男",
+      "vehicle": "余温",
+      "color": "#10b981",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "药谷掌灶人",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 3424268209
+      },
+      "signature_shell": "vortex",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "vortex",
+        "phase",
+        "prism"
+      ],
+      "exclusive_weapon_id": "ex_leg_elixir",
+      "built_in_signature": {
+        "id": "sig_leg_elixir",
+        "pilotId": "leg_elixir",
+        "name": "守炉人",
+        "sim": "vortex",
+        "kind": "vortex",
+        "color": "#10b981",
+        "damage": 26,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "聚怪牵引",
+        "description": "青铜小鼎连同底座旋出，把散弹往中心卷。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我只说尝一口。你拿盆来做甚？",
+        "收了表，听锅底。响的还是水声吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_elixir.webp",
+        "avatar": "res://assets/art/icons/leg_elixir.webp"
+      },
+      "alias": "顾长生",
+      "garage_note": "停炉半刻，车台还能温汤。来讨教火候的，先分一只小碗，沿边慢慢喝。"
+    },
+    {
+      "id": "leg_shark",
+      "name": "浅滩引航员·露比",
+      "tier": "legendary",
+      "sex": "女",
+      "vehicle": "潮水尺",
+      "color": "#f43f5e",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "潮口领航员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 1778594463
+      },
+      "signature_shell": "vortex",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "vortex",
+        "soap",
+        "pad"
+      ],
+      "exclusive_weapon_id": "ex_leg_shark",
+      "built_in_signature": {
+        "id": "sig_leg_shark",
+        "pilotId": "leg_shark",
+        "name": "亮齿",
+        "sim": "vortex",
+        "kind": "vortex",
+        "color": "#f43f5e",
+        "damage": 26,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "聚怪牵引",
+        "description": "一排倒钩沿着机械尾鳍转起来，先在水面打旋。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "想看我咬人？前排得加钱。",
+        "这个「露」……我小时候老写反。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_shark.webp",
+        "avatar": "res://assets/art/icons/leg_shark.webp"
+      },
+      "garage_note": "潮水淹过保险杠时，车头的一排刻线会从左往右露出水面。露比管这叫咧嘴。"
+    },
+    {
+      "id": "leg_panther",
+      "name": "屋顶熄灯人·阿更",
+      "tier": "legendary",
+      "sex": "男",
+      "vehicle": "一串钥匙",
+      "color": "#f59e0b",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "夜班收铺员",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 1643084872
+      },
+      "signature_shell": "boomerang",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "boomerang",
+        "foam",
+        "cluster"
+      ],
+      "exclusive_weapon_id": "ex_leg_panther",
+      "built_in_signature": {
+        "id": "sig_leg_panther",
+        "pilotId": "leg_panther",
+        "name": "夜班回旋镖",
+        "sim": "boomerang",
+        "kind": "boomerang",
+        "color": "#f59e0b",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "回旋折返",
+        "description": "发夹拔出，两端反向展开成弯月双刃。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你走亮的那边。我得借一下你的影子。",
+        "妈，灯给我留着。我从正门进。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_panther.webp",
+        "avatar": "res://assets/art/icons/leg_panther.webp"
+      },
+      "alias": "影爪",
+      "garage_note": "车钥匙一个齿也没磨平，旁边那把老铺子的钥匙倒快秃了。"
+    },
+    {
+      "id": "leg_ironhammer",
+      "name": "看火人·焦师傅",
+      "tier": "legendary",
+      "sex": "男",
+      "vehicle": "双日",
+      "color": "#f97316",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "一号炉炉长",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 3592191494
+      },
+      "signature_shell": "flare",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "flare",
+        "geyser",
+        "meteor"
+      ],
+      "exclusive_weapon_id": "ex_leg_ironhammer",
+      "built_in_signature": {
+        "id": "sig_leg_ironhammer",
+        "pilotId": "leg_ironhammer",
+        "name": "出炉铃",
+        "sim": "flare",
+        "kind": "flare",
+        "color": "#f97316",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三连齐射",
+        "description": "炉门分两扇，拨动任一扇都能送出同色信号。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "脸别凑这么近。要瞧颜色，看我眼睛。",
+        "再歪一点。把你那炉也照进来。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_ironhammer.webp",
+        "avatar": "res://assets/art/icons/leg_ironhammer.webp"
+      },
+      "alias": "铁锤",
+      "garage_note": "两面后视镜正对炉口。傍晚收工时，一轮太阳落进山里，另两轮还得烧一宿。"
+    },
+    {
+      "id": "leg_bulwark",
+      "name": "压阵队长·包姐",
+      "tier": "legendary",
+      "sex": "女",
+      "vehicle": "请抬这里",
+      "color": "#b91c1c",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "救援队长",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 3,
+        "armor": 6,
+        "aim": 3,
+        "dmg": 3,
+        "styleSeed": 2071413343
+      },
+      "signature_shell": "drill",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "drill",
+        "emp",
+        "rail"
+      ],
+      "exclusive_weapon_id": "ex_leg_bulwark",
+      "built_in_signature": {
+        "id": "sig_leg_bulwark",
+        "pilotId": "leg_bulwark",
+        "name": "前排座",
+        "sim": "drill",
+        "kind": "drill",
+        "color": "#b91c1c",
+        "damage": 33,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "深层钻岩",
+        "description": "前铲中央开出一排机械齿，压低后能钻松硬土。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我说往我身后站。你们怎么真排起队了？",
+        "我没使劲啊……哦，门框。松了！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/leg_bulwark.webp",
+        "avatar": "res://assets/art/icons/leg_bulwark.webp"
+      },
+      "alias": "瓦尔基里",
+      "garage_note": "车身各处都标了着力点，连那只常年顶班的沙袋也没落下。沙袋上多画了个笑脸。"
+    },
+    {
+      "id": "ep_silverblade",
+      "name": "第二出口·季宁",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "后门",
+      "color": "#94a3b8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "近卫队护送员",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 2593656287
+      },
+      "signature_shell": "strobe",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "strobe",
+        "sniper",
+        "flare"
+      ],
+      "exclusive_weapon_id": "ex_ep_silverblade",
+      "built_in_signature": {
+        "id": "sig_ep_silverblade",
+        "pilotId": "ep_silverblade",
+        "name": "袖刃",
+        "sim": "flash",
+        "kind": "flash",
+        "color": "#94a3b8",
+        "damage": 32,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "击退",
+        "description": "薄刃用黑色折扇遮住闪光，合扇时快门一响。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "右边那条路，散步也很好。",
+        "门我来扶。您慢点，台阶有水。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_silverblade.webp",
+        "avatar": "res://assets/art/icons/ep_silverblade.webp"
+      },
+      "alias": "诺亚",
+      "garage_note": "他给后舱门也装了门铃。某家糕点店听见这声就知道该装几盒。"
+    },
+    {
+      "id": "ep_starmap",
+      "name": "双线预报员·陶闻",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "铅笔头",
+      "color": "#818cf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "天文台测算员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 2075463555
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "homing",
+        "rail"
+      ],
+      "exclusive_weapon_id": "ex_ep_starmap",
+      "built_in_signature": {
+        "id": "sig_ep_starmap",
+        "pilotId": "ep_starmap",
+        "name": "铅笔星",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#818cf8",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "石墨细针划出一条能保留到下一次观察的灰线。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你要登报的那条，还是我肯押钱的那条？",
+        "版面借我一指宽。两条线都得登。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_starmap.webp",
+        "avatar": "res://assets/art/icons/ep_starmap.webp"
+      },
+      "alias": "露娜",
+      "garage_note": "最短的那支笔夹在炮镜上，随瞄准线走。换一张白纸，就能把上局的犹豫描下来。"
+    },
+    {
+      "id": "ep_alchemy",
+      "name": "左手匠人·阿贝尔",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "留茧",
+      "color": "#d97706",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "义肢作坊师傅",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 2937676164
+      },
+      "signature_shell": "sandstar",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sandstar",
+        "foam",
+        "mist"
+      ],
+      "exclusive_weapon_id": "ex_ep_alchemy",
+      "built_in_signature": {
+        "id": "sig_ep_alchemy",
+        "pilotId": "ep_alchemy",
+        "name": "左手签名",
+        "sim": "sandstar",
+        "kind": "sandstar",
+        "color": "#d97706",
+        "damage": 26,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "填沙",
+        "description": "一枚砂模握在机械手心，五指松开才开始落砂。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "先试试你握着舒不舒服。金子随时能镀。",
+        "小指那块别锉平。她从前这里有茧。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_alchemy.webp",
+        "avatar": "res://assets/art/icons/ep_alchemy.webp"
+      },
+      "garage_note": "客人寄来一双磨旧的手套。他照着掌心的茧在方向杆上挖了三个浅窝。"
+    },
+    {
+      "id": "ep_larkflute",
+      "name": "风口笛师·林箬",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "歪松",
+      "color": "#14b8a6",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山道传音人",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 1820503886
+      },
+      "signature_shell": "soda",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "soda",
+        "inferno",
+        "comet"
+      ],
+      "exclusive_weapon_id": "ex_ep_larkflute",
+      "built_in_signature": {
+        "id": "sig_ep_larkflute",
+        "pilotId": "ep_larkflute",
+        "name": "竹息",
+        "sim": "fizz",
+        "kind": "fizz",
+        "color": "#14b8a6",
+        "damage": 28,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "留水",
+        "description": "笛孔按下，水珠从另一头逐颗飞出。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你听，山那边的人把第二句吹快了。",
+        "我还没吹呢。那边怎么就起调了？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_larkflute.webp",
+        "avatar": "res://assets/art/icons/ep_larkflute.webp"
+      },
+      "alias": "林晚笛",
+      "garage_note": "林箬请木匠照着老松的弯处做了根扶手。夜路上摸着那道弯，就知道该往哪边拐。"
+    },
+    {
+      "id": "ep_blastrock",
+      "name": "空一拍·阿雷",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "静音踏板",
+      "color": "#eab308",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "夜班乐队鼓手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 4084469943
+      },
+      "signature_shell": "anchor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "anchor",
+        "mist",
+        "bunker"
+      ],
+      "exclusive_weapon_id": "ex_ep_blastrock",
+      "built_in_signature": {
+        "id": "sig_ep_blastrock",
+        "pilotId": "ep_blastrock",
+        "name": "重音镲",
+        "sim": "anchor",
+        "kind": "anchor",
+        "color": "#eab308",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "过顶急坠",
+        "description": "一只整面的厚鼓镲，翻到背面便能当作重锚。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我数四下。第三下谁都别出声。",
+        "都陪我空一拍。对，就第三拍！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_blastrock.webp",
+        "avatar": "res://assets/art/icons/ep_blastrock.webp"
+      },
+      "garage_note": "右脚边有块独立踏板。演出中途，琼姐只要瞪他一眼，车厢里立刻鸦雀无声。"
+    },
+    {
+      "id": "ep_rivethunter",
+      "name": "左手班·骆钉",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "左开门",
+      "color": "#dc2626",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "铆接车间带班人",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 3565702649
+      },
+      "signature_shell": "flare",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "flare",
+        "shotgun",
+        "strobe"
+      ],
+      "exclusive_weapon_id": "ex_ep_rivethunter",
+      "built_in_signature": {
+        "id": "sig_ep_rivethunter",
+        "pilotId": "ep_rivethunter",
+        "name": "左撇子",
+        "sim": "flare",
+        "kind": "flare",
+        "color": "#dc2626",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三连齐射",
+        "description": "扣住两柄铆枪的扳机，空钉帽会升空排成一行。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "左手拧的归我，右手拧的也归我。",
+        "老贺，背后这把手，能借我使使吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_rivethunter.webp",
+        "avatar": "res://assets/art/icons/ep_rivethunter.webp"
+      },
+      "alias": "黑铁",
+      "garage_note": "车门往左开，工具箱也往左开。谁来借铆钉枪，先练习用左手把门带上。"
+    },
+    {
+      "id": "ep_thunderfox",
+      "name": "借个插座·小伏",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "楼板",
+      "color": "#facc15",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "地下乐队混音师",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 1310484183
+      },
+      "signature_shell": "chain",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "chain",
+        "pixel",
+        "spring"
+      ],
+      "exclusive_weapon_id": "ex_ep_thunderfox",
+      "built_in_signature": {
+        "id": "sig_ep_thunderfox",
+        "pilotId": "ep_thunderfox",
+        "name": "走音电球",
+        "sim": "chain",
+        "kind": "chain",
+        "color": "#facc15",
+        "damage": 29,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "连锁跳电",
+        "description": "一对旧插头悬在电球两侧，抛出去还能听见电流杂音。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我就带了一根线。长嘛……要过两条街。",
+        "哎，等会儿！第二下是从指尖麻的。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_thunderfox.webp",
+        "avatar": "res://assets/art/icons/ep_thunderfox.webp"
+      },
+      "alias": "闪客",
+      "garage_note": "低音一响，脚底的木板就跟着震。小伏调好音后，常常在车里赤脚开一圈。",
+      "former_name": "借电常客·小伏"
+    },
+    {
+      "id": "ep_crimsonforge",
+      "name": "双锤铺主·燕五",
+      "tier": "epic",
+      "sex": "男",
+      "vehicle": "同炉",
+      "color": "#f97316",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山下铸工",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 889155728
+      },
+      "signature_shell": "cluster",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "cluster",
+        "star",
+        "petals"
+      ],
+      "exclusive_weapon_id": "ex_ep_crimsonforge",
+      "built_in_signature": {
+        "id": "sig_ep_crimsonforge",
+        "pilotId": "ep_crimsonforge",
+        "name": "百炼一锤",
+        "sim": "cluster",
+        "kind": "cluster",
+        "color": "#f97316",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "落地集束",
+        "description": "锤头空心，砸中时散出一盒赤热小锤。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你挑左边那把。右边我还想再敲两下。",
+        "怎么还在左手？再换一回！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_crimsonforge.webp",
+        "avatar": "res://assets/art/icons/ep_crimsonforge.webp"
+      },
+      "alias": "燕赤霄",
+      "garage_note": "左右两片挡泥板出自同一炉。有人想单买一片，燕五让他先劝动另一片。"
+    },
+    {
+      "id": "ep_nightcrow",
+      "name": "三号窗·鸦青",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "早班麻雀",
+      "color": "#fb7185",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "高塔夜间投递员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 4124863480
+      },
+      "signature_shell": "meteor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "meteor",
+        "anchor",
+        "bunker"
+      ],
+      "exclusive_weapon_id": "ex_ep_nightcrow",
+      "built_in_signature": {
+        "id": "sig_ep_nightcrow",
+        "pilotId": "ep_nightcrow",
+        "name": "栖枝",
+        "sim": "meteor",
+        "kind": "meteor",
+        "color": "#fb7185",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "天降三陨",
+        "description": "黑羽包住一颗坠星，入夜才显出红色邮戳。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "不急。窗帘往左拉一寸，我就能把信投进去了。",
+        "我收？……谁跟你说我住这儿的？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_nightcrow.webp",
+        "avatar": "res://assets/art/icons/ep_nightcrow.webp"
+      },
+      "alias": "乌羽",
+      "garage_note": "车顶横杆被麻雀占了一半。鸦青每次夜班回来，就轻轻敲另一半。"
+    },
+    {
+      "id": "ep_hymn",
+      "name": "后排领唱·克莱尔",
+      "tier": "epic",
+      "sex": "女",
+      "vehicle": "休止符",
+      "color": "#e879f9",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "圣庭合唱团指挥",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 4,
+        "aim": 2,
+        "dmg": 2,
+        "styleSeed": 1870933402
+      },
+      "signature_shell": "meteor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "meteor",
+        "comet",
+        "kite"
+      ],
+      "exclusive_weapon_id": "ex_ep_hymn",
+      "built_in_signature": {
+        "id": "sig_ep_hymn",
+        "pilotId": "ep_hymn",
+        "name": "试音叉",
+        "sim": "meteor",
+        "kind": "meteor",
+        "color": "#e879f9",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "天降三陨",
+        "description": "杖首的小星靠共鸣脱落，升到高处才变成陨星。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "掌声等一等。后排还有个音没唱完。",
+        "嘘……我敲一下。你们唱，别看我。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/ep_hymn.webp",
+        "avatar": "res://assets/art/icons/ep_hymn.webp"
+      },
+      "garage_note": "进礼拜堂前的最后一段路要熄火滑行。六排孩子都等着听最后那声刹车。"
+    },
+    {
+      "id": "rare_quantum",
+      "name": "折箱发明人·廖奇",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "套箱",
+      "color": "#22d3ee",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "货运实验员",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 1558965650
+      },
+      "signature_shell": "airburst",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "airburst",
+        "helix",
+        "kite"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_quantum",
+        "pilotId": "rare_quantum",
+        "name": "套箱实验",
+        "sim": "airburst",
+        "kind": "airburst",
+        "color": "#22d3ee",
+        "damage": 10,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "过顶空爆",
+        "description": "空爆芯是一套越开越小的透明方匣。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "请把箱子还我，里面那个也算。",
+        "小的也开一下。大家看好那张收据。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_quantum.webp",
+        "avatar": "res://assets/art/icons/rare_quantum.webp"
+      },
+      "alias": "雷欧",
+      "garage_note": "备件箱套在工具箱里。更换履带得先把整盒午餐吃完。"
+    },
+    {
+      "id": "rare_icicle",
+      "name": "雪人代理人·比安",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "红鼻头",
+      "color": "#818cf8",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "北塔失物保管员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 1827980610
+      },
+      "signature_shell": "anchor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "anchor",
+        "roller",
+        "bunker"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_icicle",
+        "pilotId": "rare_icicle",
+        "name": "失物垂钩",
+        "sim": "anchor",
+        "kind": "anchor",
+        "color": "#818cf8",
+        "damage": 34,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "过顶急坠",
+        "description": "失物牌排成的链锤，直落时信封逐封翻过。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "请把胡萝卜也登记上。雪人有权带行李。",
+        "壶放远了。第一封，三十年前的三月。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_icicle.webp",
+        "avatar": "res://assets/art/icons/rare_icicle.webp"
+      },
+      "alias": "艾莉丝",
+      "garage_note": "前灯冻裂过一回，换上红玻璃，远看活像雪人感冒。失物招领处从此有了路标。"
+    },
+    {
+      "id": "rare_obsidian",
+      "name": "倒车教员·维克托",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "退一步",
+      "color": "#6366f1",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "舰队参谋",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 342115308
+      },
+      "signature_shell": "rail",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "rail",
+        "sniper",
+        "prism"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_obsidian",
+        "pilotId": "rare_obsidian",
+        "name": "弃车",
+        "sim": "rail",
+        "kind": "rail",
+        "color": "#6366f1",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "磁轨穿薄墙",
+        "description": "棋盘边框作导轨，棋子出膛留下一格空位。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这步我想过。您等我把另一张图翻过来。",
+        "那条窄路，车头进不去……车尾呢？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_obsidian.webp",
+        "avatar": "res://assets/art/icons/rare_obsidian.webp"
+      },
+      "garage_note": "后视镜比瞄准镜还贵。镜框下方留着第一期学员的签名，全是反着写的。"
+    },
+    {
+      "id": "rare_tigercub",
+      "name": "替补上场·虎妞",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "换你来",
+      "color": "#f59e0b",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "拳馆陪练",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 585258136
+      },
+      "signature_shell": "shotgun",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "shotgun",
+        "glitter",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_tigercub",
+        "pilotId": "rare_tigercub",
+        "name": "替补拳套",
+        "sim": "shotgun",
+        "kind": "shotgun",
+        "color": "#f59e0b",
+        "damage": 6,
+        "radius": 4,
+        "ammo": 2,
+        "tag": "七连霰弹",
+        "description": "铜扣弹成一排迷你拳套，击中时齐声报数。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "师父，今天咱们换一下。你来喊加油。",
+        "师父！你倒是喊一声啊！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_tigercub.webp",
+        "avatar": "res://assets/art/icons/rare_tigercub.webp"
+      },
+      "garage_note": "方向盘上用白胶布贴了两只手印。手指短的那副在内圈，等着下一班小学徒。"
+    },
+    {
+      "id": "rare_diviner",
+      "name": "饭前只算七次·周半仙",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "菜要凉了",
+      "color": "#eab308",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山亭解签人",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3505469172
+      },
+      "signature_shell": "emp",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "emp",
+        "sandstar",
+        "mist"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_diviner",
+        "pilotId": "rare_diviner",
+        "name": "下下签",
+        "sim": "emp",
+        "kind": "emp",
+        "color": "#eab308",
+        "damage": 26,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "断油干扰",
+        "description": "签筒旋开，竹签逐根指向熄灭的灯。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你要问输赢，还是要问晚饭谁付？",
+        "底下还有俩字呢。您凑近了读。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_diviner.webp",
+        "avatar": "res://assets/art/icons/rare_diviner.webp"
+      },
+      "alias": "周玄机",
+      "garage_note": "车尾挂着一双筷子。午时一到，盘山路上就响起周半仙催人收摊的快板。"
+    },
+    {
+      "id": "rare_greatsword",
+      "name": "窄门护法·秦宽",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "两人抬",
+      "color": "#b91c1c",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山门搬运领队",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2580177251
+      },
+      "signature_shell": "comet",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "comet",
+        "strobe",
+        "rail"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_greatsword",
+        "pilotId": "rare_greatsword",
+        "name": "抬轿杠",
+        "sim": "comet",
+        "kind": "comet",
+        "color": "#b91c1c",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "远距火",
+        "description": "剑柄化作轿杠，彗尾像一条绷紧的红绸。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这东西一个人抬得起，两个人才过得去。",
+        "袋子绑剑上。包姐，您扶剑尖！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_greatsword.webp",
+        "avatar": "res://assets/art/icons/rare_greatsword.webp"
+      },
+      "alias": "秦烈",
+      "garage_note": "车底横穿着两根粗木头。遇到陡阶，乘客留在原位，领队下车，冲门里喊一声「再来一个」。"
+    },
+    {
+      "id": "rare_runeboard",
+      "name": "桌外棋手·诺拉",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "请落子",
+      "color": "#c084fc",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "圣庭阵图师",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3014495031
+      },
+      "signature_shell": "homing",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "homing",
+        "frost",
+        "prism"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_runeboard",
+        "pilotId": "rare_runeboard",
+        "name": "空一角",
+        "sim": "homing",
+        "kind": "homing",
+        "color": "#c084fc",
+        "damage": 28,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "追踪",
+        "description": "魔方少一小块，追踪星拐弯时恰好补上。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "我走这里。对，棋盘外面。",
+        "灯别挪！刚才影子到这儿。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_runeboard.webp",
+        "avatar": "res://assets/art/icons/rare_runeboard.webp"
+      },
+      "garage_note": "四方的战术桌缺了个角，刚好够对手把胳膊伸进来走第一步。"
+    },
+    {
+      "id": "rare_windblade",
+      "name": "收信剑客·孟西",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "袋底春",
+      "color": "#64748b",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "西坡驿使",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3856497709
+      },
+      "signature_shell": "ricochet3",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "ricochet3",
+        "strobe",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_windblade",
+        "pilotId": "rare_windblade",
+        "name": "寄雁",
+        "sim": "ricochet3",
+        "kind": "ricochet3",
+        "color": "#64748b",
+        "damage": 33,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "三连折射",
+        "description": "信纸折成雁，三次落地各抖出一声纸响。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "有劳，把这阵风往西借半日。",
+        "这是我教妹妹的指法。等我卷起来。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_windblade.webp",
+        "avatar": "res://assets/art/icons/rare_windblade.webp"
+      },
+      "alias": "萧寒",
+      "garage_note": "第一只雁飞回山里时，孟西把邮袋翻个面。袋底绣着一行嫩绿的小字，「今年回家」。"
+    },
+    {
+      "id": "rare_holyshield",
+      "name": "圆盾值日生·安珂",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "长柄伞",
+      "color": "#f5f3ff",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "礼拜堂门卫",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 1918225228
+      },
+      "signature_shell": "mist",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "mist",
+        "pad",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_holyshield",
+        "pilotId": "rare_holyshield",
+        "name": "伞沿",
+        "sim": "mist",
+        "kind": "mist",
+        "color": "#f5f3ff",
+        "damage": 24,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "回血",
+        "description": "伞骨从盾下撑开，雾珠沿伞沿垂成一圈。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "贴紧点。湿的是哪边肩膀？",
+        "一、二……谁的尾巴？底下还有一个！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_holyshield.webp",
+        "avatar": "res://assets/art/icons/rare_holyshield.webp"
+      },
+      "alias": "塞拉",
+      "garage_note": "车尾支起旧伞，整条街的衬衫都晾了上来。明天的巡逻得绕开有树的那段。"
+    },
+    {
+      "id": "rare_herbalist",
+      "name": "识泥人·白芷",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "红泥黑沙",
+      "color": "#10b981",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "药谷育苗师",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 895752320
+      },
+      "signature_shell": "geyser",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "geyser",
+        "soda",
+        "soap"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_herbalist",
+        "pilotId": "rare_herbalist",
+        "name": "地火煎",
+        "sim": "geyser",
+        "kind": "geyser",
+        "color": "#10b981",
+        "damage": 27,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "熔岩喷涌",
+        "description": "药葫芦塞着铜壶嘴，热泉先顶起一片叶。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "先把鞋底给我看看。走过哪里，泥巴知道。",
+        "师父，再绕一圈。这回走慢点。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_herbalist.webp",
+        "avatar": "res://assets/art/icons/rare_herbalist.webp"
+      },
+      "garage_note": "左履带带回南坡的红泥，右履带沾着溪底的黑沙。两边各刮一碗，留作春播。"
+    },
+    {
+      "id": "rare_hyena",
+      "name": "破烂行主·阿牙",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "落槌",
+      "color": "#ea580c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "回收场拍卖师",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3023679276
+      },
+      "signature_shell": "bunker",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "bunker",
+        "roller",
+        "shotgun"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_hyena",
+        "pilotId": "rare_hyena",
+        "name": "再用一次",
+        "sim": "bunker",
+        "kind": "bunker",
+        "color": "#ea580c",
+        "damage": 32,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "破岩钻地",
+        "description": "钻头由旧扳手拼成，打完还有一把能拧。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "就这价？您等一等，我自己先加两块。",
+        "你往里走。再远点！听见就喊。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_hyena.webp",
+        "avatar": "res://assets/art/icons/rare_hyena.webp"
+      },
+      "garage_note": "收场那一槌落得太重，把引擎盖敲出个坑。现在阿牙往坑里搁零钱。"
+    },
+    {
+      "id": "rare_moongame",
+      "name": "败局收藏家·容九娘",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "半席",
+      "color": "#e2e8f0",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山中棋社社主",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2440778555
+      },
+      "signature_shell": "phase",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "phase",
+        "sniper",
+        "mirror"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_moongame",
+        "pilotId": "rare_moongame",
+        "name": "影子先行",
+        "sim": "phase",
+        "kind": "phase",
+        "color": "#e2e8f0",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "穿墙幽灵",
+        "description": "黑棋入壁，另一面浮出白棋的影子。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "都听你的。可我这一步，还没输完呢。",
+        "我借桌角放颗子。你看灯下。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_moongame.webp",
+        "avatar": "res://assets/art/icons/rare_moongame.webp"
+      },
+      "alias": "慕容雪",
+      "garage_note": "车后只铺半张竹席。另一半给山下茶馆作了告示，征人来解她上回输的那一局。"
+    },
+    {
+      "id": "rare_nano",
+      "name": "欢迎退货·苏菲",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "松香",
+      "color": "#2dd4bf",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "义肢工坊技师",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2799210492
+      },
+      "signature_shell": "acid",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "acid",
+        "frost",
+        "rail"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_nano",
+        "pilotId": "rare_nano",
+        "name": "去金漆",
+        "sim": "acid",
+        "kind": "acid",
+        "color": "#2dd4bf",
+        "damage": 28,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "深坑强酸",
+        "description": "带缺口的镀金瓶，蚀痕中显出一枚指纹。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "先别夸。说说看，哪儿最不好使？",
+        "再来一遍。就刚才绕过去的那个音。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_nano.webp",
+        "avatar": "res://assets/art/icons/rare_nano.webp"
+      },
+      "garage_note": "方向杆上有一圈琥珀色的手印。来试义手的孩子们喜欢听握紧时那声吱呀。",
+      "former_name": "退展人·苏菲"
+    },
+    {
+      "id": "rare_sledge",
+      "name": "整墙搬家·猛子",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "墙根",
+      "color": "#dc2626",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "拆迁班吊装手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 2091533721
+      },
+      "signature_shell": "bunker",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "bunker",
+        "anchor",
+        "roller"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_sledge",
+        "pilotId": "rare_sledge",
+        "name": "轻一点",
+        "sim": "bunker",
+        "kind": "bunker",
+        "color": "#dc2626",
+        "damage": 32,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "破岩钻地",
+        "description": "八角锤面套软垫，收紧才露出破岩齿。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这面墙好拆。墙上那行字谁来收？",
+        "墙脚下穿根轴。让它自己走！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_sledge.webp",
+        "avatar": "res://assets/art/icons/rare_sledge.webp"
+      },
+      "garage_note": "拆下的砖头逐块写好门牌，竖在挡板内侧。有时一整条街都坐他的车回家。"
+    },
+    {
+      "id": "rare_apothecary",
+      "name": "一滴先生·卢卡",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "半匙",
+      "color": "#9333ea",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "药房配剂师",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 4160810872
+      },
+      "signature_shell": "frost",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "frost",
+        "sniper",
+        "mirror"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_apothecary",
+        "pilotId": "rare_apothecary",
+        "name": "半匙夜色",
+        "sim": "frost",
+        "kind": "frost",
+        "color": "#9333ea",
+        "damage": 25,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "冰壳减速",
+        "description": "药匙倾斜半寸，空中的琥珀液滴结成冰壳。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "闭眼，伸舌头。说好了，就苦一滴。",
+        "先别喝。把两只杯子换一下。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_apothecary.webp",
+        "avatar": "res://assets/art/icons/rare_apothecary.webp"
+      },
+      "alias": "卢卡斯",
+      "garage_note": "「匀速，左转，停车。」沿杯壁那道水痕量下来，这次乘客仅洒了半匙。",
+      "former_name": "一滴先生·弥洛"
+    },
+    {
+      "id": "rare_tracker",
+      "name": "撒种侦察兵·田野",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "左脚",
+      "color": "#78716c",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "旧渠勘路员",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 1114143498
+      },
+      "signature_shell": "garden",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "garden",
+        "sandstar",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_tracker",
+        "pilotId": "rare_tracker",
+        "name": "脚印会开花",
+        "sim": "bloom",
+        "kind": "bloom",
+        "color": "#78716c",
+        "damage": 29,
+        "radius": 10,
+        "ammo": 3,
+        "tag": "大坑塑形",
+        "description": "侦察镜筒飞出一簇种子，沿履带印散开。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "跟我的左脚走。右脚刚才踩空了。",
+        "走有白绒球那边。光杆那头风大！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_tracker.webp",
+        "avatar": "res://assets/art/icons/rare_tracker.webp"
+      },
+      "alias": "卡尔",
+      "garage_note": "撒籽的小孔只开在左侧。田野下车把左脚踩进车辙，回来时总能顺着脚印找到车门。"
+    },
+    {
+      "id": "rare_reddeer",
+      "name": "十年慢递·双铃",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "慢件",
+      "color": "#fb7185",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "跨海邮差",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 4121161856
+      },
+      "signature_shell": "rail",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "rail",
+        "strobe",
+        "shotgun"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_reddeer",
+        "pilotId": "rare_reddeer",
+        "name": "退信专线",
+        "sim": "rail",
+        "kind": "rail",
+        "color": "#fb7185",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "磁轨穿薄墙",
+        "description": "邮袋扣变成导轨，一线穿过两枚防水邮戳。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "地址确实沉了。收件人又没沉。",
+        "别动！我再退两步，连船一起拍。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_reddeer.webp",
+        "avatar": "res://assets/art/icons/rare_reddeer.webp"
+      },
+      "alias": "铃鹿",
+      "garage_note": "前挡风玻璃上贴了两张年历，一张今年，一张十年前。窗缝里压着几朵干花。"
+    },
+    {
+      "id": "rare_flamepupil",
+      "name": "开门学徒·罗兰",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "门把手",
+      "color": "#fb7185",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "剧团控火师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 3678637517
+      },
+      "signature_shell": "inferno",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "inferno",
+        "geyser",
+        "comet"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_flamepupil",
+        "pilotId": "rare_flamepupil",
+        "name": "火苗排队",
+        "sim": "inferno",
+        "kind": "inferno",
+        "color": "#fb7185",
+        "damage": 12,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "三连火雨",
+        "description": "三把火钥匙依次转动，最后一把总要回拧。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "给我三次机会。刚才是热身。",
+        "第三百个，要是烫了就递给我。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_flamepupil.webp",
+        "avatar": "res://assets/art/icons/rare_flamepupil.webp"
+      },
+      "garage_note": "车门把手一面热一面凉。罗兰在凉的那面刻了颗小小的雪花，摸黑也找得到。"
+    },
+    {
+      "id": "rare_snowferret",
+      "name": "过期免费·白糖",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "趁热",
+      "color": "#f472b6",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街口消息贩子",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 469564222
+      },
+      "signature_shell": "strobe",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "strobe",
+        "kite",
+        "sniper"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_snowferret",
+        "pilotId": "rare_snowferret",
+        "name": "快照半价",
+        "sim": "flash",
+        "kind": "flash",
+        "color": "#f472b6",
+        "damage": 32,
+        "radius": 6,
+        "ammo": 3,
+        "tag": "击退",
+        "description": "墨镜两片镜框轮流当快门，一张留底。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这个秘密过了午夜就免费。你现在还买吗？",
+        "薇拉！至少让我先买一块啊！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_snowferret.webp",
+        "avatar": "res://assets/art/icons/rare_snowferret.webp"
+      },
+      "garage_note": "报架贴着发动机，刚印好的小报拿到手里总是烫的。白糖收钱时会特意摸摸纸温。"
+    },
+    {
+      "id": "rare_drill",
+      "name": "听墙人·隋工",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "竹筷",
+      "color": "#ea580c",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "北堤钻探班长",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 906777269
+      },
+      "signature_shell": "drill",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "drill",
+        "bunker",
+        "anchor"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_drill",
+        "pilotId": "rare_drill",
+        "name": "空心山",
+        "sim": "drill",
+        "kind": "drill",
+        "color": "#ea580c",
+        "damage": 33,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "深层钻岩",
+        "description": "钻头接上听筒，入土后指针随空响跳动。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这地方太响了。给我一根筷子。",
+        "我敲两下，你回三下。往我这边走！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_drill.webp",
+        "avatar": "res://assets/art/icons/rare_drill.webp"
+      },
+      "alias": "铁钻",
+      "garage_note": "挡风玻璃下常年夹着两根筷子。隋工管一根叫听筒，另一根叫备用听筒。"
+    },
+    {
+      "id": "rare_nightpatrol",
+      "name": "绕路巡官·格雷",
+      "tier": "rare",
+      "sex": "男",
+      "vehicle": "沿街灯",
+      "color": "#475569",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "南街夜巡员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 4025626006
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "emp",
+        "rail"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_nightpatrol",
+        "pilotId": "rare_nightpatrol",
+        "name": "临街灯",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#475569",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "肩灯压成一线，针尖映着猫瞳般的两点绿光。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你从屋顶走，我得挨家跟人打招呼。",
+        "她把热水搁窗台了。你自己看。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_nightpatrol.webp",
+        "avatar": "res://assets/art/icons/rare_nightpatrol.webp"
+      },
+      "garage_note": "左灯照路，右灯低半寸。夜里巡到南街，正好扫过每家门口的台阶。"
+    },
+    {
+      "id": "rare_inspector",
+      "name": "分毫必究·艾达",
+      "tier": "rare",
+      "sex": "女",
+      "vehicle": "归零",
+      "color": "#b91c1c",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "弹药质检员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 2,
+        "aim": 1,
+        "dmg": 1,
+        "styleSeed": 877772706
+      },
+      "signature_shell": "geyser",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "geyser",
+        "inferno",
+        "cluster"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_rare_inspector",
+        "pilotId": "rare_inspector",
+        "name": "沸点红线",
+        "sim": "geyser",
+        "kind": "geyser",
+        "color": "#b91c1c",
+        "damage": 27,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "熔岩喷涌",
+        "description": "玻璃管升出红柱，铜勺被第一股热泉顶起。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "谁说没有刻度？汤勺背后这条就是。",
+        "别掏钱，借您那枚纪念币称称。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/rare_inspector.webp",
+        "avatar": "res://assets/art/icons/rare_inspector.webp"
+      },
+      "garage_note": "艾达在秤台上给空车称重，待指针归零，才准学徒把口袋翻出来。"
+    },
+    {
+      "id": "com_drillmaster",
+      "name": "反例教官·马克",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "满分",
+      "color": "#0ea5e9",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "模拟训练教官",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2327144910
+      },
+      "signature_shell": "flare",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "flare",
+        "strobe",
+        "kite"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_drillmaster",
+        "pilotId": "com_drillmaster",
+        "name": "满分脱靶",
+        "sim": "flare",
+        "kind": "flare",
+        "color": "#0ea5e9",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三连齐射",
+        "description": "教鞭一甩，信号弹排出一列歪斜的勾。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "往我这儿瞄。旁边那块牌子我赔不起第二回。",
+        "停。倒回去。看她踩的是哪块踏板。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_drillmaster.webp",
+        "avatar": "res://assets/art/icons/com_drillmaster.webp"
+      },
+      "garage_note": "「满分」是学生们凑钱喷的。教官掀起引擎盖，盖底下还藏着「倒扣」两个大字。"
+    },
+    {
+      "id": "com_redsparrow",
+      "name": "借檐飞车·顺子",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "晾衣绳",
+      "color": "#fb923c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "屋顶赛跑手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3004022146
+      },
+      "signature_shell": "kite",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "kite",
+        "spring",
+        "star"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_redsparrow",
+        "pilotId": "com_redsparrow",
+        "name": "屋脊风筝",
+        "sim": "lift",
+        "kind": "lift",
+        "color": "#fb923c",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "飘浮",
+        "description": "纸燕子衔着欠条，爬升时翼尖抖出碎纸。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你报个门牌有什么用？晾的什么，快说！",
+        "阿更，把剪子扔上来！这家是蓝的！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_redsparrow.webp",
+        "avatar": "res://assets/art/icons/com_redsparrow.webp"
+      },
+      "alias": "飞羽",
+      "garage_note": "车顶的横绳拴着几枚衣夹。每跑过一家天台，顺子就把一枚夹子推到另一头。"
+    },
+    {
+      "id": "com_blasttrainee",
+      "name": "压轴学徒·帕蒂",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "掌声以后",
+      "color": "#c026d3",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "舞台焰火助手",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2989648491
+      },
+      "signature_shell": "meteor",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "meteor",
+        "cluster",
+        "inferno"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_blasttrainee",
+        "pilotId": "com_blasttrainee",
+        "name": "小小谢幕",
+        "sim": "meteor",
+        "kind": "meteor",
+        "color": "#c026d3",
+        "damage": 14,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "天降三陨",
+        "description": "从帽沿发射的陨星，落地后鞠一次躬。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "坐最后一排的，待会儿记得往上看呀。",
+        "先别落幕。楼上还有个人在唱！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_blasttrainee.webp",
+        "avatar": "res://assets/art/icons/com_blasttrainee.webp"
+      },
+      "garage_note": "驾驶座缝里有一张发黄的谢幕单。最后一行用铅笔添了两个字，「开走」。"
+    },
+    {
+      "id": "com_courier",
+      "name": "抬头签收·柯斌",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "挂号信",
+      "color": "#38bdf8",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "高塔投递员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2494349359
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "strobe",
+        "marble"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_courier",
+        "pilotId": "com_courier",
+        "name": "门铃快件",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#38bdf8",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "包裹绳收成针，钻过窄缝时响一声门铃。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "收件人写「往上看」。我看了，脖子疼。",
+        "灯抬高点儿。门铃往上走了！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_courier.webp",
+        "avatar": "res://assets/art/icons/com_courier.webp"
+      },
+      "alias": "杰克",
+      "garage_note": "收件人以前得爬上履带签字。后来他把签收板装到了撑衣杆头上。",
+      "former_name": "四投快递·柯斌"
+    },
+    {
+      "id": "com_runescribe",
+      "name": "页脚画师·伊文",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "纸缝",
+      "color": "#8b5cf6",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "秘库誊录员",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3977114888
+      },
+      "signature_shell": "homing",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "homing",
+        "helix",
+        "sniper"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_runescribe",
+        "pilotId": "com_runescribe",
+        "name": "行间小路",
+        "sim": "homing",
+        "kind": "homing",
+        "color": "#8b5cf6",
+        "damage": 28,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "追踪",
+        "description": "追踪星拖着淡色铅笔灰，转折处画一枚勾。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "麻烦您签在这儿。歪点也没关系。",
+        "这行别描正，她认得自己的字。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_runescribe.webp",
+        "avatar": "res://assets/art/icons/com_runescribe.webp"
+      },
+      "alias": "伊娃",
+      "garage_note": "旧通行证排成一列，嵌在观察窗边。每当车子加速，纸缝里就游出鱼群。",
+      "former_name": "留白抄手·伊文"
+    },
+    {
+      "id": "com_scribe",
+      "name": "伙房校对·温朴",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "油纸册",
+      "color": "#64748b",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "谱房抄录人",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 393454404
+      },
+      "signature_shell": "sandstar",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sandstar",
+        "foam",
+        "soda"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_scribe",
+        "pilotId": "com_scribe",
+        "name": "夹页",
+        "sim": "sandstar",
+        "kind": "sandstar",
+        "color": "#64748b",
+        "damage": 26,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "填沙",
+        "description": "书简间抖出一缕细砂，托起最重的书脊。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这行字是祖师写的。瞧，旁边还粘着饭粒。",
+        "这滴油底下……还压着一行小字。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_scribe.webp",
+        "avatar": "res://assets/art/icons/com_scribe.webp"
+      },
+      "alias": "温书",
+      "garage_note": "翻开随车手册，夹层里全是温朴的小字。最起油光的那两页，学徒们都能背。",
+      "former_name": "饭印校对·温朴"
+    },
+    {
+      "id": "com_watermirror",
+      "name": "听水学徒·蒂姆",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "一碗水",
+      "color": "#60a5fa",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "旧渠测水员",
+      "kit": "splash",
+      "passive": {
+        "id": "splash",
+        "name": "蓄水加成",
+        "short": "留水量 +18% · 水淹 +2",
+        "description": "水系弹留水量增加 18%，敌人浸在深水中时每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 4158396917
+      },
+      "signature_shell": "pad",
+      "signature_bonus": {
+        "type": "damage",
+        "pct": 12,
+        "label": "专属加成：本人使用伤害 +12%"
+      },
+      "shell_ids": [
+        "pop",
+        "pad",
+        "soda",
+        "soap"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_watermirror",
+        "pilotId": "com_watermirror",
+        "name": "涟漪试纸",
+        "sim": "pad",
+        "kind": "pad",
+        "color": "#60a5fa",
+        "damage": 22,
+        "radius": 8,
+        "ammo": 3,
+        "tag": "弹飞自保",
+        "description": "水镜扣成圆垫，弹跳后留下一圈同心波纹。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "嘘，汤面刚平。麻烦再敲一声。",
+        "第一圈散了。等着，蓝碗里还有一圈。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_watermirror.webp",
+        "avatar": "res://assets/art/icons/com_watermirror.webp"
+      },
+      "garage_note": "车停稳后，先把那只碗端到车顶。不平的路面靠眼睛看，漏水的地道得等波纹。"
+    },
+    {
+      "id": "com_nightmechanic",
+      "name": "守夜扳手·小曲",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "该交班了",
+      "color": "#dc2626",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "夜班机修工",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 4082224493
+      },
+      "signature_shell": "flare",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "flare",
+        "shotgun",
+        "strobe"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_nightmechanic",
+        "pilotId": "com_nightmechanic",
+        "name": "下班信号",
+        "sim": "flare",
+        "kind": "flare",
+        "color": "#dc2626",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三连齐射",
+        "description": "小闹钟拨针逐一扫过，三束信号照进车间。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你接着聊。我一掏扳手，它就装没事。",
+        "整备长，把你兜里的东西掏出来。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_nightmechanic.webp",
+        "avatar": "res://assets/art/icons/com_nightmechanic.webp"
+      },
+      "alias": "小凯",
+      "garage_note": "从驾驶座上能一眼看见换班窗。交班灯亮起，小曲把扳手递出去，接过一只热馒头。"
+    },
+    {
+      "id": "com_blackcat",
+      "name": "弯道裁判·黑桃",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "红牌",
+      "color": "#f43f5e",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街区记分员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3484175381
+      },
+      "signature_shell": "ricochet3",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "ricochet3",
+        "homing",
+        "marble"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_blackcat",
+        "pilotId": "com_blackcat",
+        "name": "重掷一次",
+        "sim": "ricochet3",
+        "kind": "ricochet3",
+        "color": "#f43f5e",
+        "damage": 33,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "三连折射",
+        "description": "红心筹码竖着跳，第三次落下才翻到正面。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "压线，扣两分。刚才那个弯……能再来一遍吗？",
+        "分是不能还。能给我签个名吗？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_blackcat.webp",
+        "avatar": "res://assets/art/icons/com_blackcat.webp"
+      },
+      "alias": "咪娅",
+      "garage_note": "裁判车的尾灯做成了两张红牌。只要她一踩刹车，后面的车手就齐刷刷举手。"
+    },
+    {
+      "id": "com_shellcollector",
+      "name": "五枚整·阿默",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "空箱",
+      "color": "#52525b",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "弹壳回收员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 944206210
+      },
+      "signature_shell": "homing",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "homing",
+        "emp",
+        "kite"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_shellcollector",
+        "pilotId": "com_shellcollector",
+        "name": "少一枚",
+        "sim": "homing",
+        "kind": "homing",
+        "color": "#52525b",
+        "damage": 28,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "追踪",
+        "description": "空壳嵌入小星，追踪时箱盖轻轻敲着拍子。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "五枚。你换只手敲，也还是五枚。",
+        "回了两声。小灯，是你就再敲一下。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_shellcollector.webp",
+        "avatar": "res://assets/art/icons/com_shellcollector.webp"
+      },
+      "garage_note": "按回收站的规矩，空箱才准叠放。阿默只要站在车边敲一下，搬运工便知道该搬哪箱。"
+    },
+    {
+      "id": "com_minelamp",
+      "name": "水线标记员·小灯",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "第二道水线",
+      "color": "#f59e0b",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "矿坑探照员",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2859083216
+      },
+      "signature_shell": "flare",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "flare",
+        "kite",
+        "strobe"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_minelamp",
+        "pilotId": "com_minelamp",
+        "name": "来这边",
+        "sim": "flare",
+        "kind": "flare",
+        "color": "#f59e0b",
+        "damage": 13,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "三连齐射",
+        "description": "头灯打出数束黄光，最高那束拖一条小旗。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "别跟最亮那盏。那是我掉下去的。",
+        "看我靴子！刚才水只到鞋跟。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_minelamp.webp",
+        "avatar": "res://assets/art/icons/com_minelamp.webp"
+      },
+      "garage_note": "退水时，驾驶座上能瞧见两道刻线。等低处那道也露出来，小灯才把车灯转向出路。"
+    },
+    {
+      "id": "com_firecharger",
+      "name": "开路手·窦安",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "请留一路",
+      "color": "#ef4444",
+      "faction": "iron",
+      "faction_name": "铁血重工",
+      "role_title": "消防队突击手",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1690739418
+      },
+      "signature_shell": "inferno",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "inferno",
+        "soda",
+        "comet"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_firecharger",
+        "pilotId": "com_firecharger",
+        "name": "逆火旗",
+        "sim": "inferno",
+        "kind": "inferno",
+        "color": "#ef4444",
+        "damage": 12,
+        "radius": 6,
+        "ammo": 2,
+        "tag": "三连火雨",
+        "description": "三枚旗头依次发出橙焰，旗杆中缝始终透亮。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "谁点的火待会儿再问。先给我留条路。",
+        "这缺口只能过一辆车。担架呢？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_firecharger.webp",
+        "avatar": "res://assets/art/icons/com_firecharger.webp"
+      },
+      "alias": "阿焰",
+      "garage_note": "车尾漆了两道平行的白线。中间隔着担架的宽度，另加两个人的胳膊。",
+      "former_name": "缺口第一名·窦安"
+    },
+    {
+      "id": "com_nightwatch",
+      "name": "快七分·班恩",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "睡衣",
+      "color": "#6366f1",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "北塔守钟人",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3851303008
+      },
+      "signature_shell": "boomerang",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "boomerang",
+        "kite",
+        "mirror"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_nightwatch",
+        "pilotId": "com_nightwatch",
+        "name": "回来报时",
+        "sim": "boomerang",
+        "kind": "boomerang",
+        "color": "#6366f1",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "回旋折返",
+        "description": "钟摆离开提灯，折返时拨亮灯芯。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "慢着，桥上还有个背邮袋的。你先把耳朵捂上。",
+        "程雪，快闪两下车灯！船走了没？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_nightwatch.webp",
+        "avatar": "res://assets/art/icons/com_nightwatch.webp"
+      },
+      "alias": "艾伦",
+      "garage_note": "第一次进城参赛，车队统一领条纹罩布。班恩取来针线，在车头缝了个胸袋。"
+    },
+    {
+      "id": "com_spiritcook",
+      "name": "末席也有份·苏小满",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "第二屉",
+      "color": "#f59e0b",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山门面点师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 4241951734
+      },
+      "signature_shell": "mist",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "mist",
+        "soda",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_spiritcook",
+        "pilotId": "com_spiritcook",
+        "name": "蒸笼白雾",
+        "sim": "mist",
+        "kind": "mist",
+        "color": "#f59e0b",
+        "damage": 24,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "回血",
+        "description": "两层竹笼错开一道缝，雾里隐约有包子褶。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "你们打慢些，皮还没擀好。",
+        "锅借我搭两层。您的那只也在里头。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_spiritcook.webp",
+        "avatar": "res://assets/art/icons/com_spiritcook.webp"
+      },
+      "garage_note": "一屉放在车上卖，另一屉挂在车尾。跑得最慢的师弟追上来，伸手正好够得着。"
+    },
+    {
+      "id": "com_startailor",
+      "name": "龙角裁缝·佩里",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "放一尺",
+      "color": "#a78bfa",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "剧院服装师",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 49784945
+      },
+      "signature_shell": "comet",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "comet",
+        "inferno",
+        "geyser"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_startailor",
+        "pilotId": "com_startailor",
+        "name": "金线放长",
+        "sim": "comet",
+        "kind": "comet",
+        "color": "#a78bfa",
+        "damage": 30,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "远距火",
+        "description": "彗星拖着软尺，尺边一针针滚出金线。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "恭喜，角又长了。您那笔账也长了。",
+        "往下跳。放心，我站在布底下呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_startailor.webp",
+        "avatar": "res://assets/art/icons/com_startailor.webp"
+      },
+      "alias": "塞巴斯",
+      "garage_note": "佩里替车缝罩衣，前后各留半尺。量过伊芙的角，他不肯担保这辆车明年还这么长。",
+      "former_name": "龙角裁缝·裴洛"
+    },
+    {
+      "id": "com_talisman",
+      "name": "歪笔头·小砚",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "弯腰",
+      "color": "#dc2626",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "符堂学徒",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3601162163
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "strobe",
+        "rail"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_talisman",
+        "pilotId": "com_talisman",
+        "name": "歪一笔",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#dc2626",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "纸人弯腰让开直线，朱笔尖穿风而过。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "长老，这个错字明天还考吗？",
+        "长老，别改！我描直的那张先裂了！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_talisman.webp",
+        "avatar": "res://assets/art/icons/com_talisman.webp"
+      },
+      "alias": "沈砚",
+      "garage_note": "进符堂要过三道矮门，小砚每次都会下意识低头。直到有一天她发现自己还坐在车里。"
+    },
+    {
+      "id": "com_hangarcheck",
+      "name": "冷尺子·顾松",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "塞规",
+      "color": "#64748b",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "轴套巡检员",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2938260051
+      },
+      "signature_shell": "frost",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "frost",
+        "homing",
+        "mirror"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_hangarcheck",
+        "pilotId": "com_hangarcheck",
+        "name": "冬尺",
+        "sim": "frost",
+        "kind": "frost",
+        "color": "#64748b",
+        "damage": 25,
+        "radius": 8,
+        "ammo": 2,
+        "tag": "冰壳减速",
+        "description": "卡尺两端同时结霜，合拢时抖落冰屑。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "整备长，劳驾。对着别处哈气。",
+        "那只也别动。咱们等它凉。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_hangarcheck.webp",
+        "avatar": "res://assets/art/icons/com_hangarcheck.webp"
+      },
+      "alias": "悠真",
+      "garage_note": "钥匙上拴着一对通止规。每天收车，先试通端，再试止端，最后才锁门。"
+    },
+    {
+      "id": "com_cheetah",
+      "name": "夜单骑手·乔安",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "今晚有月亮",
+      "color": "#eab308",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "快车队替班员",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1708765770
+      },
+      "signature_shell": "phase",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "phase",
+        "rail",
+        "strobe"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_cheetah",
+        "pilotId": "com_cheetah",
+        "name": "夜单",
+        "sim": "phase",
+        "kind": "phase",
+        "color": "#eab308",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "穿墙幽灵",
+        "description": "车灯罩里夹一张船票，穿墙时剪掉票角。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "最晚那班？我认得。汽笛第二声有点哑。",
+        "两张船票？可这儿就我一个人啊。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_cheetah.webp",
+        "avatar": "res://assets/art/icons/com_cheetah.webp"
+      },
+      "alias": "凯蒂",
+      "garage_note": "接了夜单，乔安就把遮光板翻上去。没有月亮的夜晚，玻璃上有她自己画的那轮。"
+    },
+    {
+      "id": "com_hillwatch",
+      "name": "午睡值日·石午",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "一地松针",
+      "color": "#475569",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "山门守更人",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2367327273
+      },
+      "signature_shell": "sniper",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "sniper",
+        "frost",
+        "homing"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_hillwatch",
+        "pilotId": "com_hillwatch",
+        "name": "松针落地",
+        "sim": "sniper",
+        "kind": "sniper",
+        "color": "#475569",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "穿风狙击",
+        "description": "空竹筒藏松针，出膛时只闻一声鸟鸣。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "过了三辆车。第二辆的左履带该紧紧了。",
+        "谢师叔，您从墙里伸只手出来就成。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_hillwatch.webp",
+        "avatar": "res://assets/art/icons/com_hillwatch.webp"
+      },
+      "alias": "林闲",
+      "garage_note": "值日簿里夹着几撮松针，石午用它们给履带拓纹。新来的得先留下一个车印。"
+    },
+    {
+      "id": "com_herbgather",
+      "name": "谢幕花童·乌梅",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "睡个好觉",
+      "color": "#f472b6",
+      "faction": "arcane",
+      "faction_name": "秘银圣庭",
+      "role_title": "药圃采花人",
+      "kit": "grove",
+      "passive": {
+        "id": "grove",
+        "name": "场域续航",
+        "short": "火与地形弹 +1 发 · 灼烧 +2",
+        "description": "火系或地形类弹药开局多 1 发，敌人在火中每秒额外受到 2 点伤害。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1979546304
+      },
+      "signature_shell": "mist",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "mist",
+        "pad",
+        "foam"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_herbgather",
+        "pilotId": "com_herbgather",
+        "name": "不眠花篮",
+        "sim": "mist",
+        "kind": "mist",
+        "color": "#f472b6",
+        "damage": 24,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "回血",
+        "description": "花篮底部是翻叶风扇，白雾沿箭头散开。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "别闻这篮。睡过头的，明早替我浇花。",
+        "醒神草在后台！谁还能跑得动？"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_herbgather.webp",
+        "avatar": "res://assets/art/icons/com_herbgather.webp"
+      },
+      "alias": "莉娜",
+      "garage_note": "卸货后得开着舱盖绕药圃跑两圈。晚香草的味道散干净了，乌梅才敢开去送早班花。"
+    },
+    {
+      "id": "com_sheepseam",
+      "name": "边角铺·棉棉",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "留个线头",
+      "color": "#fb923c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "街区缝补匠",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 690121002
+      },
+      "signature_shell": "glitter",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "glitter",
+        "star",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_sheepseam",
+        "pilotId": "com_sheepseam",
+        "name": "反光针脚",
+        "sim": "glitter",
+        "kind": "glitter",
+        "color": "#fb923c",
+        "damage": 8,
+        "radius": 4,
+        "ammo": 2,
+        "tag": "五连散",
+        "description": "半圆针插吐出亮片，扇缘显出三行针脚。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "这点布够了。你再剪两刀，我还得替你补。",
+        "最黑的那一段，麻烦你再开慢点。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_sheepseam.webp",
+        "avatar": "res://assets/art/icons/com_sheepseam.webp"
+      },
+      "garage_note": "脚垫缝得很结实，只留一截蓝线。谁要是半路崩了扣子，抽一尺去就好。"
+    },
+    {
+      "id": "com_wolfpup",
+      "name": "墙上签名·阿野",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "师傅的手印",
+      "color": "#ea580c",
+      "faction": "wild",
+      "faction_name": "野性街区",
+      "role_title": "车铺学徒",
+      "kit": "rush",
+      "passive": {
+        "id": "rush",
+        "name": "敏捷底盘",
+        "short": "行驶速度 +18% · 爬坡增强",
+        "description": "行驶速度提高 18%，能直接越过更高的陡坡。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 2721109037
+      },
+      "signature_shell": "roller",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "roller",
+        "boomerang",
+        "spring"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_wolfpup",
+        "pilotId": "com_wolfpup",
+        "name": "没干的漆",
+        "sim": "roller",
+        "kind": "roller",
+        "color": "#ea580c",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "滚坡",
+        "description": "轮胎包住漆罐，沿坡脚滚出一条湿银线。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "再往前一点。对，我就要镜子里那抹银。",
+        "有啊。您往左站，看这块后视镜。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_wolfpup.webp",
+        "avatar": "res://assets/art/icons/com_wolfpup.webp"
+      },
+      "garage_note": "交车那天，师傅把手搭在车门上。阿野补了三遍漆，始终绕开那只手印。"
+    },
+    {
+      "id": "com_shieldtest",
+      "name": "盾后验收员·里昂",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "半熟",
+      "color": "#3b82f6",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "护盾试车手",
+      "kit": "spark",
+      "passive": {
+        "id": "spark",
+        "name": "连锁弹射",
+        "short": "反弹/分裂伤害 +12%",
+        "description": "反弹、分裂和散射类弹药伤害 +12%。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 1795906465
+      },
+      "signature_shell": "rail",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "rail",
+        "meteor",
+        "anchor"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_shieldtest",
+        "pilotId": "com_shieldtest",
+        "name": "裂纹样本",
+        "sim": "rail",
+        "kind": "rail",
+        "color": "#3b82f6",
+        "damage": 35,
+        "radius": 5,
+        "ammo": 2,
+        "tag": "磁轨穿薄墙",
+        "description": "蛋托形弹匣，贯通光把裂纹照得通亮。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "拍完威风的那面了？进来，借你个座。",
+        "第二箱到了。包姐，这回您坐盾后。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_shieldtest.webp",
+        "avatar": "res://assets/art/icons/com_shieldtest.webp"
+      },
+      "garage_note": "车门上的蛋黄漆补了六次。里昂坚持要比早餐盘上那颗再深一号。"
+    },
+    {
+      "id": "com_bannerboy",
+      "name": "只拍到鞋·青旗",
+      "tier": "common",
+      "sex": "男",
+      "vehicle": "露个脸",
+      "color": "#38bdf8",
+      "faction": "xian",
+      "faction_name": "太虚仙宗",
+      "role_title": "太虚引旗弟子",
+      "kit": "control",
+      "passive": {
+        "id": "control",
+        "name": "稳流校准",
+        "short": "受风偏移 −15%",
+        "description": "发射弹药受风力影响减少 15%，逆风局更好瞄。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 3946264346
+      },
+      "signature_shell": "phase",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "phase",
+        "mist",
+        "homing"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_bannerboy",
+        "pilotId": "com_bannerboy",
+        "name": "旗后有人",
+        "sim": "phase",
+        "kind": "phase",
+        "color": "#38bdf8",
+        "damage": 32,
+        "radius": 7,
+        "ammo": 2,
+        "tag": "穿墙幽灵",
+        "description": "小阵旗穿墙，旗面翻出背后那个人的剪影。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "往左挪一寸。好，这回能看见我了。",
+        "剑主，就这么挑着！我跑过去，您别松手！"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_bannerboy.webp",
+        "avatar": "res://assets/art/icons/com_bannerboy.webp"
+      },
+      "alias": "白羽",
+      "garage_note": "旗台底下锯了个小圆窗。看台上的人一喊青旗，窗里先钻出来个脑袋。",
+      "former_name": "旗后的人·青旗"
+    },
+    {
+      "id": "com_coldchain",
+      "name": "低温专递·程雪",
+      "tier": "common",
+      "sex": "女",
+      "vehicle": "白雾",
+      "color": "#67e8f9",
+      "faction": "star",
+      "faction_name": "星环联邦",
+      "role_title": "北塔冷链员",
+      "kit": "lab",
+      "passive": {
+        "id": "lab",
+        "name": "实验增量",
+        "short": "特殊弹半径 +10%",
+        "description": "所有特殊弹爆炸半径 +10%，更容易蹭到掩体后面的目标。"
+      },
+      "stats": {
+        "hp": 100,
+        "fuel": 2,
+        "armor": 0,
+        "aim": 0,
+        "dmg": 0,
+        "styleSeed": 469300322
+      },
+      "signature_shell": "emp",
+      "signature_bonus": {
+        "type": "ammo",
+        "delta": 1,
+        "label": "专属加成：本人携带 +1 发"
+      },
+      "shell_ids": [
+        "pop",
+        "emp",
+        "vortex",
+        "frost"
+      ],
+      "exclusive_weapon_id": null,
+      "built_in_signature": {
+        "id": "sig_com_coldchain",
+        "pilotId": "com_coldchain",
+        "name": "白雾签收",
+        "sim": "emp",
+        "kind": "emp",
+        "color": "#67e8f9",
+        "damage": 26,
+        "radius": 9,
+        "ammo": 2,
+        "tag": "断油干扰",
+        "description": "橙色插销一拔，冷柜倒计时跳成一圈雪花。",
+        "isBuiltInSignature": true
+      },
+      "emotes": [
+        "麻烦快点签。我睫毛冻一块儿了。",
+        "谁在敲盒盖？收货人还没到呢。"
+      ],
+      "assets": {
+        "portrait": "res://assets/art/thumb/com_coldchain.webp",
+        "avatar": "res://assets/art/icons/com_coldchain.webp"
+      },
+      "alias": "莉莉",
+      "garage_note": "夏天进站，车后会拖一小截白雾。小孩拿着汽水排队，想借她的货厢冰一会儿。"
+    }
+  ]
+}

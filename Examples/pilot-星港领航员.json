@@ -1,0 +1,44 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u1": {
+			"base": "soda",
+			"body": "",
+			"damage": 48,
+			"gate": 1.5,
+			"gravity": 100,
+			"initial": 6,
+			"kind": "ammo",
+			"limit": 3,
+			"name": "潮声弹",
+			"radius": 14,
+			"refill": 3.0,
+			"speed": 116,
+			"supply": "stock"
+		},
+		"@u8": {
+			"ammo": [
+				"@u1",
+				"rapid",
+				"drill",
+				"pop"
+			],
+			"base": "algebra",
+			"body": "",
+			"frame": "medium",
+			"hp": 152,
+			"kind": "pilot",
+			"name": "星港领航员",
+			"portrait": "",
+			"power": 125,
+			"shield": 17,
+			"skills": [
+				"boost",
+				"shield",
+				"repair",
+				"aps"
+			]
+		}
+	},
+	"root": "@u8"
+}

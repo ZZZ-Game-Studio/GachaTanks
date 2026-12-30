@@ -1,0 +1,15 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u9": {
+			"body": "",
+			"cap": 2,
+			"effect": "fan",
+			"icon": "comet",
+			"kind": "upgrade",
+			"name": "两翼护航",
+			"value": 2
+		}
+	},
+	"root": "@u9"
+}

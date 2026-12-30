@@ -1,0 +1,17 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u2": {
+			"enemies": [
+				"boss"
+			],
+			"goal": "battle",
+			"kind": "stage",
+			"map": "neon",
+			"name": "午夜拦截",
+			"seed": 818,
+			"surface": []
+		}
+	},
+	"root": "@u2"
+}

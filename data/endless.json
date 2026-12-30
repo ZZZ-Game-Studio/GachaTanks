@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "perks": [
+    {
+      "id": "snack",
+      "name": "续航点心",
+      "text": "立刻回 16 点耐久，上限不变。",
+      "heal": 16
+    },
+    {
+      "id": "extraFoam",
+      "name": "泡沫盒",
+      "text": "下场多带 1 发泡沫砖。",
+      "ammoId": "foam",
+      "ammoDelta": 1
+    },
+    {
+      "id": "extraGum",
+      "name": "回弹便携袋",
+      "text": "下场多带 1 发弹弹糖。",
+      "ammoId": "gum",
+      "ammoDelta": 1
+    },
+    {
+      "id": "extraStar",
+      "name": "折纸包",
+      "text": "下场多带 1 发折星。",
+      "ammoId": "star",
+      "ammoDelta": 1
+    },
+    {
+      "id": "extraSoda",
+      "name": "汽水随身壶",
+      "text": "下场多带 1 发汽水泡。",
+      "ammoId": "soda",
+      "ammoDelta": 1
+    },
+    {
+      "id": "extraKite",
+      "name": "备用风筝",
+      "text": "下场多带 1 发风风筝。",
+      "ammoId": "kite",
+      "ammoDelta": 1
+    },
+    {
+      "id": "extraPixel",
+      "name": "多一盏灯",
+      "text": "下场多带 1 发像素灯。",
+      "ammoId": "pixel",
+      "ammoDelta": 1
+    },
+    {
+      "id": "emergency",
+      "name": "紧急补漆",
+      "text": "立刻回 10 点耐久，顺手换层新色。",
+      "heal": 10
+    }
+  ],
+  "relics": [
+    {
+      "id": "relic_dmg",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "高能装药",
+      "text": "全程所有炮弹伤害 +18%（永久叠加）。",
+      "relic": "dmg",
+      "delta": 1
+    },
+    {
+      "id": "relic_hull",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "复合装甲板",
+      "text": "最大耐久永久 +20，并立刻回复 20 点耐久。",
+      "relic": "hull",
+      "delta": 1,
+      "maxHpDelta": 20,
+      "heal": 20
+    },
+    {
+      "id": "relic_blast",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "破片扩爆芯",
+      "text": "爆炸溅射半径 +14%、击退 +25%（永久叠加）。",
+      "relic": "blast",
+      "delta": 1
+    },
+    {
+      "id": "relic_crit",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "精密火控镜",
+      "text": "暴击率 +18%（暴击造成 1.55× 伤害，永久叠加）。",
+      "relic": "crit",
+      "delta": 1
+    },
+    {
+      "id": "relic_shield",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "波形护盾器",
+      "text": "此后每波开局自动获得 +14 护盾（永久叠加）。",
+      "relic": "shield",
+      "delta": 1
+    },
+    {
+      "id": "relic_armor",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "反应装甲",
+      "text": "受到的所有伤害固定减免 3 点（永久叠加）。",
+      "relic": "armor",
+      "delta": 1
+    },
+    {
+      "id": "relic_crate",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "军需补给线",
+      "text": "立刻获得 3 枚高阶特弹，且此后每波获胜额外 +1 枚特弹。",
+      "relic": "crate",
+      "delta": 1,
+      "grantRandom": 3
+    },
+    {
+      "id": "relic_wind",
+      "kind": "relic",
+      "badge": "永久改造",
+      "name": "陀螺稳定翼",
+      "text": "风力干扰 -35%，高抛（≥58°）伤害 +15%（永久叠加）。",
+      "relic": "wind",
+      "delta": 1
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ms_twin_barrel",
+      "badge": "核心改造",
+      "name": "双连发主炮",
+      "text": "每次发射额外追加 1 发副弹（55% 威力），火力全面质变。"
+    },
+    {
+      "id": "ms_vampiric",
+      "badge": "核心改造",
+      "name": "吸血装甲核心",
+      "text": "造成伤害的 22% 转化为自身耐久回复，越打越稳。"
+    },
+    {
+      "id": "ms_shatter",
+      "badge": "核心改造",
+      "name": "破甲溅射炮管",
+      "text": "全程伤害 +20%、爆炸半径 +22%，并无视敌人 50% 护甲。"
+    },
+    {
+      "id": "ms_arsenal",
+      "badge": "核心改造",
+      "name": "全自动弹药厂",
+      "text": "立刻获得 3 枚高阶特弹，且此后每波开局自动补给 2 枚高阶特弹。"
+    },
+    {
+      "id": "ms_aegis",
+      "badge": "核心改造",
+      "name": "永动护盾核心",
+      "text": "每波开局 +28 护盾，且每 2 个我方回合自动再生 +10 护盾。"
+    },
+    {
+      "id": "ms_sky_lord",
+      "badge": "核心改造",
+      "name": "天穹风控矩阵",
+      "text": "完全免疫风力干扰，且高抛（≥58°）发射伤害额外 +35%。"
+    },
+    {
+      "id": "ms_crit_chain",
+      "badge": "核心改造",
+      "name": "暴击连击火控",
+      "text": "暴击率 +30%，暴击倍率提升至 1.75×，暴击命中下回合 +1 移动力。"
+    }
+  ],
+  "overdrives": [
+    {
+      "id": "burst_overdrive",
+      "kind": "overdrive",
+      "badge": "下波爆发",
+      "name": "超载弹仓",
+      "text": "下一波全程伤害 +85% 并附带 +25 开局护盾（爆发远高于常规维修）。",
+      "overdrive": {
+        "id": "overdrive",
+        "label": "超载 +85%伤/+25盾",
+        "dmgBonus": 0.85,
+        "shield": 25
+      }
+    },
+    {
+      "id": "burst_double",
+      "kind": "overdrive",
+      "badge": "下波爆发",
+      "name": "双联强袭包",
+      "text": "下一波前 2 次发射触发双连发（副弹 80% 威力），并永久入库 2 枚集束弹。",
+      "overdrive": {
+        "id": "double",
+        "label": "双联强袭 ×2",
+        "doubleShots": 2
+      },
+      "ammoBundle": {
+        "cluster": 2
+      }
+    },
+    {
+      "id": "burst_armory",
+      "kind": "armory",
+      "badge": "重火空投",
+      "name": "重型弹药箱",
+      "text": "永久入库 2 枚追踪弹 + 2 枚烈焰弹 + 2 枚狙击弹（跨波累计）。",
+      "ammoBundle": {
+        "homing": 2,
+        "inferno": 2,
+        "sniper": 2
+      }
+    }
+  ],
+  "mutators": [
+    {
+      "id": "canyon_wind",
+      "name": "狂风峡谷",
+      "badge": "狂风",
+      "desc": "风力 ×1.5，高抛（≥58°）伤害 +20%",
+      "terrainPool": [
+        "mesa",
+        "quarry",
+        "ruins"
+      ],
+      "windMult": 1.5,
+      "gravBase": 1,
+      "highArcBonus": 0.2
+    },
+    {
+      "id": "low_grav",
+      "name": "低重力山脊",
+      "badge": "低重",
+      "desc": "重力 0.74g，弹道更远更飘，溅射半径 +12%",
+      "terrainPool": [
+        "neon",
+        "ice",
+        "workshop"
+      ],
+      "windMult": 0.9,
+      "gravBase": 0.74,
+      "radiusBonus": 0.12
+    },
+    {
+      "id": "volatile",
+      "name": "高爆矿坑",
+      "badge": "高爆",
+      "desc": "全场爆炸伤害 +20%，击退更强",
+      "terrainPool": [
+        "quarry",
+        "mesa",
+        "workshop"
+      ],
+      "windMult": 1,
+      "gravBase": 1.04,
+      "dmgBonus": 0.2,
+      "knockbackBonus": 0.35
+    },
+    {
+      "id": "fortress",
+      "name": "堡垒掩体",
+      "badge": "堡垒",
+      "desc": "双方开局各得 +14 护甲护盾，破甲与高抛更关键",
+      "terrainPool": [
+        "ruins",
+        "workshop",
+        "ice"
+      ],
+      "windMult": 0.85,
+      "gravBase": 1.02,
+      "bothShield": 14
+    },
+    {
+      "id": "supply_zone",
+      "name": "空投补给区",
+      "badge": "补给",
+      "desc": "获胜额外掉落 +2 枚高阶特弹，开局随机补 1 枚特弹",
+      "terrainPool": [
+        "rain",
+        "neon",
+        "workshop"
+      ],
+      "windMult": 1.05,
+      "gravBase": 0.96,
+      "bonusDrop": 2,
+      "startFreeAmmo": 1
+    },
+    {
+      "id": "overcharge",
+      "name": "过载靶场",
+      "badge": "过载",
+      "desc": "全场暴击率 +20%（1.55× 伤害），快节奏高爆发",
+      "terrainPool": [
+        "neon",
+        "rain",
+        "mesa"
+      ],
+      "windMult": 1.1,
+      "gravBase": 0.95,
+      "critBonus": 0.2
+    }
+  ],
+  "affixes": [
+    {
+      "id": "fortress_armor",
+      "name": "重甲堡垒",
+      "badge": "重甲",
+      "desc": "开局 +22 护盾，常驻减伤 20%",
+      "eliteHook": "brace",
+      "shieldBonus": 22,
+      "dmgReduction": 0.2,
+      "shells": [
+        "bunker",
+        "foamstack",
+        "gum"
+      ]
+    },
+    {
+      "id": "twin_turret",
+      "name": "双联炮台",
+      "badge": "双联",
+      "desc": "每次发射追加 1 发副弹（45% 威力）",
+      "eliteHook": null,
+      "doubleShotMult": 0.45,
+      "shells": [
+        "cluster",
+        "shotgun",
+        "petals"
+      ]
+    },
+    {
+      "id": "frost_sniper",
+      "name": "寒冰狙击",
+      "badge": "寒狙",
+      "desc": "携带寒冰/狙击特弹，命中减速且瞄准更准",
+      "eliteHook": null,
+      "aimBonus": 0.06,
+      "shells": [
+        "sniper",
+        "frost",
+        "homing"
+      ]
+    },
+    {
+      "id": "flame_mortar",
+      "name": "烈焰迫击",
+      "badge": "烈焰",
+      "desc": "携带烈焰与集束弹，爆炸范围 +18%",
+      "eliteHook": null,
+      "radiusBonus": 0.18,
+      "shells": [
+        "inferno",
+        "cluster",
+        "comet"
+      ]
+    },
+    {
+      "id": "shield_core",
+      "name": "护盾核心",
+      "badge": "护盾",
+      "desc": "每 2 个对手回合再生 +12 护盾，低血量急修",
+      "eliteHook": "repair",
+      "shieldBonus": 14,
+      "regenShield": 12,
+      "shells": [
+        "homing",
+        "roller",
+        "star"
+      ]
+    },
+    {
+      "id": "wind_commander",
+      "name": "风控指挥官",
+      "badge": "风控",
+      "desc": "无视 70% 风力，第 3 回合强制反转风向",
+      "eliteHook": "gust",
+      "windResist": 0.7,
+      "shells": [
+        "comet",
+        "sniper",
+        "kite"
+      ]
+    }
+  ],
+  "high_tier_shells": [
+    "cluster",
+    "homing",
+    "sniper",
+    "inferno",
+    "bunker",
+    "comet",
+    "frost",
+    "roller"
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 48 48"><title>氪金坦克 · Gacha Tanks</title><rect width="48" height="48" rx="10" fill="#071321"/><g transform="translate(24 24) scale(1.12)"><path d="M11.4703,-6.1181 A13,13 0 0,1 -4.4479,12.2154" stroke="#ffd383" fill="none" stroke-width="1.7"/>
+<path d="M-11.4703,6.1181 A13,13 0 0,1 4.4479,-12.2154" stroke="#ffd383" fill="none" stroke-width="1.7"/>
+<polygon fill="#ffd383" points="11,0 2.1779,2.1779 0,11 -2.1779,2.1779 -11,0 -2.1779,-2.1779 0,-11 2.1779,-2.1779"/>
+<polyline stroke-width="2" fill="none" stroke="#ffd383" points="-18,8 -4,5 17,-10 11,-9"/>
+<polygon fill="#ffd383" points="-6,-10 -9.208,-9.208 -10,-6 -10.792,-9.208 -14,-10 -10.792,-10.792 -10,-14 -9.208,-10.792"/></g></svg>

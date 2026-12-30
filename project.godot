@@ -1,0 +1,41 @@
+config_version=5
+
+[application]
+
+config/name="氪金坦克 · Gacha Tanks"
+config/version="0.5.1"
+config/icon="res://assets/brand/selene-256.png"
+config/description="氪金坦克 · Gacha Tanks"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+DataRegistry="*res://scripts/DataRegistry.gd"
+ProfileStore="*res://scripts/ProfileStore.gd"
+I18n="*res://scripts/I18n.gd"
+AudioManager="*res://scripts/AudioManager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[gui]
+
+theme/custom="res://assets/theme/default_theme.tres"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.027451, 0.0509804, 0.101961, 1)
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=1
+
+textures/vram_compression/import_etc2_astc=true

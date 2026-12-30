@@ -1,0 +1,15 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u3": {
+			"body": "",
+			"cap": 2,
+			"effect": "hull",
+			"icon": "anchor",
+			"kind": "upgrade",
+			"name": "船坞补强",
+			"value": 35
+		}
+	},
+	"root": "@u3"
+}

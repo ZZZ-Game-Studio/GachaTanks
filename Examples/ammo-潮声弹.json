@@ -1,0 +1,21 @@
+{
+	"format": "gt-kit-1",
+	"items": {
+		"@u1": {
+			"base": "soda",
+			"body": "",
+			"damage": 48,
+			"gate": 1.5,
+			"gravity": 100,
+			"initial": 6,
+			"kind": "ammo",
+			"limit": 3,
+			"name": "潮声弹",
+			"radius": 14,
+			"refill": 3.0,
+			"speed": 116,
+			"supply": "stock"
+		}
+	},
+	"root": "@u1"
+}

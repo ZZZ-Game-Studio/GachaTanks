@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "count": 8,
+  "items": [
+    {
+      "id": "workshop",
+      "name": "后勤机库",
+      "theme_colors": [
+        "#576e8d",
+        "#263953",
+        "#a8877c"
+      ],
+      "roughness": 0.12,
+      "has_water_basin": false,
+      "has_rock_outcrops": false,
+      "turf_color": "#34d399",
+      "soil_color": "#8b634b",
+      "stone_color": "#475569",
+      "sky_top": "#070d1a",
+      "sky_bottom": "#1e293b",
+      "gravity": 1.0
+    },
+    {
+      "id": "quarry",
+      "name": "糖石采场",
+      "theme_colors": [
+        "#824f75",
+        "#4b304d",
+        "#dbae89"
+      ],
+      "roughness": 0.21,
+      "has_water_basin": false,
+      "has_rock_outcrops": true,
+      "turf_color": "#dbae89",
+      "soil_color": "#8c5a52",
+      "stone_color": "#584463",
+      "sky_top": "#1c1024",
+      "sky_bottom": "#4b304d",
+      "gravity": 1.0
+    },
+    {
+      "id": "rain",
+      "name": "雨线码头",
+      "theme_colors": [
+        "#455f77",
+        "#223545",
+        "#9fc9cf"
+      ],
+      "roughness": 0.13,
+      "has_water_basin": true,
+      "has_rock_outcrops": false,
+      "turf_color": "#67b7c2",
+      "soil_color": "#4b5c6b",
+      "stone_color": "#2a3b4c",
+      "sky_top": "#0b1924",
+      "sky_bottom": "#223545",
+      "gravity": 1.0
+    },
+    {
+      "id": "marsh",
+      "name": "泡泡湿地",
+      "theme_colors": [
+        "#50657c",
+        "#314357",
+        "#7eafad"
+      ],
+      "roughness": 0.11,
+      "has_water_basin": true,
+      "has_rock_outcrops": false,
+      "turf_color": "#52b788",
+      "soil_color": "#5c6b57",
+      "stone_color": "#314357",
+      "sky_top": "#0d1f26",
+      "sky_bottom": "#2a414c",
+      "gravity": 1.0
+    },
+    {
+      "id": "mesa",
+      "name": "纸带高原",
+      "theme_colors": [
+        "#62467f",
+        "#452c6e",
+        "#de927b"
+      ],
+      "roughness": 0.2,
+      "has_water_basin": false,
+      "has_rock_outcrops": true,
+      "turf_color": "#e09f7d",
+      "soil_color": "#a85d4c",
+      "stone_color": "#5b3b6e",
+      "sky_top": "#1a0f2e",
+      "sky_bottom": "#452c6e",
+      "gravity": 1.0
+    },
+    {
+      "id": "ruins",
+      "name": "旧台座",
+      "theme_colors": [
+        "#705675",
+        "#3f384d",
+        "#e0ad83"
+      ],
+      "roughness": 0.16,
+      "has_water_basin": true,
+      "has_rock_outcrops": true,
+      "turf_color": "#c9a679",
+      "soil_color": "#7b6258",
+      "stone_color": "#4d445c",
+      "sky_top": "#171324",
+      "sky_bottom": "#3f384d",
+      "gravity": 1.0
+    },
+    {
+      "id": "ice",
+      "name": "冰柜山脊",
+      "theme_colors": [
+        "#737fa8",
+        "#3f517a",
+        "#b8d1e3"
+      ],
+      "roughness": 0.15,
+      "has_water_basin": true,
+      "has_rock_outcrops": false,
+      "turf_color": "#bae6fd",
+      "soil_color": "#647ea8",
+      "stone_color": "#334e7a",
+      "sky_top": "#0c1a33",
+      "sky_bottom": "#2d4a7a",
+      "gravity": 1.0
+    },
+    {
+      "id": "neon",
+      "name": "夜航街机",
+      "theme_colors": [
+        "#453771",
+        "#261c46",
+        "#d779c8"
+      ],
+      "roughness": 0.16,
+      "has_water_basin": false,
+      "has_rock_outcrops": true,
+      "turf_color": "#f472b6",
+      "soil_color": "#4c2c69",
+      "stone_color": "#261c46",
+      "sky_top": "#090418",
+      "sky_bottom": "#2b1654",
+      "gravity": 1.0
+    }
+  ]
+}

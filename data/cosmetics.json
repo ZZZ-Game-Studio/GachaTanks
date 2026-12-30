@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "count": 80,
+  "items": [
+    {
+      "id": "skin_cyber",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "赛博霓虹涂装",
+      "color": "#22d3ee",
+      "desc": "高饱和青紫霓虹装甲，夜航地图自带反光。",
+      "finish": "cyber",
+      "look": {
+        "main": "#22d3ee",
+        "shadow": "#312e81",
+        "accent": "#f472b6"
+      }
+    },
+    {
+      "id": "skin_sakura",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "樱吹雪涂装",
+      "color": "#f9a8d4",
+      "desc": "浅樱粉与暖白瓷釉涂装，炮口都带着花瓣味。",
+      "finish": "prism",
+      "look": {
+        "main": "#f9a8d4",
+        "shadow": "#831843",
+        "accent": "#fef08a"
+      }
+    },
+    {
+      "id": "skin_obsidian",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "暗金黑曜涂装",
+      "color": "#f59e0b",
+      "desc": "哑光黑曜底漆配鎏金描边，尊贵感拉满。",
+      "finish": "royal",
+      "look": {
+        "main": "#334155",
+        "shadow": "#0f172a",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "skin_pixel",
+      "category": "skin",
+      "tier": "epic",
+      "name": "像素复古涂装",
+      "color": "#4ade80",
+      "desc": "经典八位机卡带配色，致敬像素黄金年代。",
+      "finish": "cyber",
+      "look": {
+        "main": "#4ade80",
+        "shadow": "#14532d",
+        "accent": "#fef08a"
+      }
+    },
+    {
+      "id": "skin_porcelain",
+      "category": "skin",
+      "tier": "epic",
+      "name": "皇家瓷白涂装",
+      "color": "#e2e8f0",
+      "desc": "温润瓷白配青花蓝饰条，优雅得像茶具。",
+      "finish": "royal",
+      "look": {
+        "main": "#e2e8f0",
+        "shadow": "#1e3a8a",
+        "accent": "#38bdf8"
+      }
+    },
+    {
+      "id": "skin_magma",
+      "category": "skin",
+      "tier": "epic",
+      "name": "熔岩裂纹涂装",
+      "color": "#fb923c",
+      "desc": "黑曜焦岩透出炽热熔岩纹路，越打越烫。",
+      "finish": "lava",
+      "look": {
+        "main": "#fb923c",
+        "shadow": "#451a03",
+        "accent": "#fde047"
+      }
+    },
+    {
+      "id": "skin_minttea",
+      "category": "skin",
+      "tier": "rare",
+      "name": "海盐薄荷涂装",
+      "color": "#5eead4",
+      "desc": "夏日限定清新薄荷绿，看着就降暑。",
+      "look": {
+        "main": "#5eead4",
+        "shadow": "#134e4a",
+        "accent": "#f0fdfa"
+      }
+    },
+    {
+      "id": "skin_sunset",
+      "category": "skin",
+      "tier": "rare",
+      "name": "落日橘子涂装",
+      "color": "#fdba74",
+      "desc": "黄昏橘粉渐变，下班路上最温柔的颜色。",
+      "look": {
+        "main": "#fdba74",
+        "shadow": "#7c2d12",
+        "accent": "#fef3c7"
+      }
+    },
+    {
+      "id": "paint_nebula",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "极光星云涂装",
+      "color": "#6366f1",
+      "desc": "深空星尘与极光蓝紫流光，装甲自带银河闪烁。",
+      "finish": "nebula",
+      "look": {
+        "main": "#6366f1",
+        "shadow": "#1e1b4b",
+        "accent": "#38bdf8"
+      }
+    },
+    {
+      "id": "paint_jade",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "太虚青玉仙涂",
+      "color": "#34d399",
+      "desc": "温润仙玉底漆嵌以鎏金仙纹，御剑出行必备。",
+      "finish": "jade",
+      "look": {
+        "main": "#34d399",
+        "shadow": "#064e3b",
+        "accent": "#fde68a"
+      }
+    },
+    {
+      "id": "paint_prism",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "幻彩镭射涂装",
+      "color": "#f472b6",
+      "desc": "全息棱镜折射七彩霓虹，战场最耀眼的焦点。",
+      "finish": "prism",
+      "look": {
+        "main": "#f472b6",
+        "shadow": "#3b0764",
+        "accent": "#22d3ee"
+      }
+    },
+    {
+      "id": "paint_paladin",
+      "category": "skin",
+      "tier": "legendary",
+      "name": "圣殿流金涂装",
+      "color": "#fbbf24",
+      "desc": "秘银白甲配圣殿流金徽纹，庄严且华贵。",
+      "finish": "royal",
+      "look": {
+        "main": "#f8fafc",
+        "shadow": "#334155",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "paint_crimson",
+      "category": "skin",
+      "tier": "epic",
+      "name": "绯红机甲涂装",
+      "color": "#e11d48",
+      "desc": "哑光暗曜黑配绯红棱线，三倍速既视感。",
+      "finish": "stealth",
+      "look": {
+        "main": "#e11d48",
+        "shadow": "#4c0519",
+        "accent": "#fda4af"
+      }
+    },
+    {
+      "id": "paint_frost",
+      "category": "skin",
+      "tier": "epic",
+      "name": "霜雪白银涂装",
+      "color": "#7dd3fc",
+      "desc": "极地冰晶釉面，机身凝结冷冽寒霜光泽。",
+      "finish": "frost",
+      "look": {
+        "main": "#e0f2fe",
+        "shadow": "#0c4a6e",
+        "accent": "#7dd3fc"
+      }
+    },
+    {
+      "id": "paint_abyss",
+      "category": "skin",
+      "tier": "epic",
+      "name": "深海幽蓝涂装",
+      "color": "#1d4ed8",
+      "desc": "万米深海幽蓝配荧光水母青纹，神秘冷峻。",
+      "finish": "nebula",
+      "look": {
+        "main": "#1d4ed8",
+        "shadow": "#0f172a",
+        "accent": "#22d3ee"
+      }
+    },
+    {
+      "id": "paint_acid",
+      "category": "skin",
+      "tier": "epic",
+      "name": "赛博酸绿涂装",
+      "color": "#84cc16",
+      "desc": "黑夜街头荧光酸绿电路涂装，张扬不羁。",
+      "finish": "cyber",
+      "look": {
+        "main": "#84cc16",
+        "shadow": "#1a2e05",
+        "accent": "#bef264"
+      }
+    },
+    {
+      "id": "paint_violet",
+      "category": "skin",
+      "tier": "epic",
+      "name": "暗夜紫罗兰涂装",
+      "color": "#9333ea",
+      "desc": "幽邃暗夜紫配品红光刃条纹。",
+      "finish": "cyber",
+      "look": {
+        "main": "#9333ea",
+        "shadow": "#2e1065",
+        "accent": "#e879f9"
+      }
+    },
+    {
+      "id": "paint_dragon",
+      "category": "skin",
+      "tier": "epic",
+      "name": "炽焰龙鳞涂装",
+      "color": "#dc2626",
+      "desc": "赤红龙鳞暗涌金火脉络，火力全开。",
+      "finish": "lava",
+      "look": {
+        "main": "#dc2626",
+        "shadow": "#450a0a",
+        "accent": "#fbbf24"
+      }
+    },
+    {
+      "id": "paint_bamboo",
+      "category": "skin",
+      "tier": "rare",
+      "name": "翡翠竹韵涂装",
+      "color": "#10b981",
+      "desc": "清雅竹青与嫩芽绿拼色，静谧从容。",
+      "finish": "jade",
+      "look": {
+        "main": "#10b981",
+        "shadow": "#065f46",
+        "accent": "#a7f3d0"
+      }
+    },
+    {
+      "id": "paint_candy",
+      "category": "skin",
+      "tier": "rare",
+      "name": "糖果马卡龙涂装",
+      "color": "#f9a8d4",
+      "desc": "草莓粉配天蓝糖霜，甜度超标。",
+      "finish": "prism",
+      "look": {
+        "main": "#f9a8d4",
+        "shadow": "#9d174d",
+        "accent": "#93c5fd"
+      }
+    },
+    {
+      "id": "paint_desert",
+      "category": "skin",
+      "tier": "rare",
+      "name": "沙漠迷彩涂装",
+      "color": "#d97706",
+      "desc": "沙丘黄褐斜纹迷彩，硬派野战风。",
+      "look": {
+        "main": "#d97706",
+        "shadow": "#78350f",
+        "accent": "#fef3c7",
+        "pattern": "stripe"
+      }
+    },
+    {
+      "id": "paint_olive",
+      "category": "skin",
+      "tier": "common",
+      "name": "军工橄榄涂装",
+      "color": "#65a30d",
+      "desc": "经典军工橄榄绿底漆，皮实耐看。",
+      "look": {
+        "main": "#65a30d",
+        "shadow": "#365314",
+        "accent": "#d9f99d"
+      }
+    },
+    {
+      "id": "muzzle_prism",
+      "category": "muzzle",
+      "tier": "legendary",
+      "name": "虹彩星爆炮口焰",
+      "color": "#f43f5e",
+      "desc": "开炮瞬间绽放七彩棱光星芒。",
+      "style": "prism"
+    },
+    {
+      "id": "muzzle_gold",
+      "category": "muzzle",
+      "tier": "epic",
+      "name": "鎏金礼花炮口焰",
+      "color": "#fbbf24",
+      "desc": "金箔火花四溅，自带老板大气场。",
+      "style": "gold"
+    },
+    {
+      "id": "muzzle_plasma",
+      "category": "muzzle",
+      "tier": "epic",
+      "name": "蓝焰等离子口焰",
+      "color": "#38bdf8",
+      "desc": "科幻感十足的电蓝离子喷射。",
+      "style": "plasma"
+    },
+    {
+      "id": "muzzle_sakura",
+      "category": "muzzle",
+      "tier": "rare",
+      "name": "花瓣吹雪口焰",
+      "color": "#f472b6",
+      "desc": "开炮飘出柔和樱花粉光晕。",
+      "style": "sakura"
+    },
+    {
+      "id": "muzzle_emerald",
+      "category": "muzzle",
+      "tier": "rare",
+      "name": "翠绿疾风口焰",
+      "color": "#4ade80",
+      "desc": "清爽翠绿风压波纹。",
+      "style": "emerald"
+    },
+    {
+      "id": "muzzle_ember",
+      "category": "muzzle",
+      "tier": "common",
+      "name": "暖炉火星口焰",
+      "color": "#fb923c",
+      "desc": "经典炽热橙红火星。",
+      "style": "ember"
+    },
+    {
+      "id": "muzzle_void",
+      "category": "muzzle",
+      "tier": "legendary",
+      "name": "黑洞坍缩炮口",
+      "color": "#a855f7",
+      "desc": "炮口形成暗紫引力坍缩奇点与虚空冲击环。",
+      "style": "void"
+    },
+    {
+      "id": "muzzle_sword",
+      "category": "muzzle",
+      "tier": "legendary",
+      "name": "太虚剑气炮口",
+      "color": "#2dd4bf",
+      "desc": "击发刹那斩出青金月牙剑气。",
+      "style": "sword"
+    },
+    {
+      "id": "muzzle_rail",
+      "category": "muzzle",
+      "tier": "legendary",
+      "name": "星环轨道电弧",
+      "color": "#22d3ee",
+      "desc": "磁轨炮同款三连加速光环与高频电弧。",
+      "style": "rail"
+    },
+    {
+      "id": "muzzle_rune",
+      "category": "muzzle",
+      "tier": "epic",
+      "name": "圣庭法阵炮口",
+      "color": "#fbbf24",
+      "desc": "炮口展开金色圣庭几何魔法阵发射。",
+      "style": "rune"
+    },
+    {
+      "id": "muzzle_dragon",
+      "category": "muzzle",
+      "tier": "epic",
+      "name": "龙息烈焰炮口",
+      "color": "#f97316",
+      "desc": "咆哮的橙金龙息锥焰席卷炮口前方。",
+      "style": "dragon"
+    },
+    {
+      "id": "muzzle_thunder",
+      "category": "muzzle",
+      "tier": "epic",
+      "name": "雷霆怒斩炮口",
+      "color": "#60a5fa",
+      "desc": "多道分叉苍蓝闪电从炮膛劈出。",
+      "style": "thunder"
+    },
+    {
+      "id": "muzzle_frost",
+      "category": "muzzle",
+      "tier": "rare",
+      "name": "霜晶冰环炮口",
+      "color": "#bae6fd",
+      "desc": "六角冰晶与寒雾冲击环同步绽放。",
+      "style": "frost"
+    },
+    {
+      "id": "muzzle_shadow",
+      "category": "muzzle",
+      "tier": "rare",
+      "name": "暗影紫爆炮口",
+      "color": "#c084fc",
+      "desc": "幽暗紫雾裹挟锐利星火喷涌而出。",
+      "style": "shadow"
+    },
+    {
+      "id": "trail_rainbow",
+      "category": "trail",
+      "tier": "legendary",
+      "name": "虹光流星拖尾",
+      "color": "#f472b6",
+      "desc": "如抽卡出金流星般耀眼的弹道拖尾。"
+    },
+    {
+      "id": "trail_gold",
+      "category": "trail",
+      "tier": "epic",
+      "name": "星辉碎金拖尾",
+      "color": "#fde047",
+      "desc": "一路撒下金色星尘点阵。"
+    },
+    {
+      "id": "trail_cyber",
+      "category": "trail",
+      "tier": "epic",
+      "name": "赛博像素拖尾",
+      "color": "#22d3ee",
+      "desc": "方块像素流拖尾，科技感爆棚。"
+    },
+    {
+      "id": "trail_frost",
+      "category": "trail",
+      "tier": "rare",
+      "name": "冰晶雪雾拖尾",
+      "color": "#bae6fd",
+      "desc": "清冷冰晶虚线轨迹。"
+    },
+    {
+      "id": "trail_violet",
+      "category": "trail",
+      "tier": "rare",
+      "name": "幻紫星轨拖尾",
+      "color": "#c084fc",
+      "desc": "神秘紫色光带。"
+    },
+    {
+      "id": "trail_amber",
+      "category": "trail",
+      "tier": "common",
+      "name": "琥珀虚线拖尾",
+      "color": "#fbbf24",
+      "desc": "干脆利落的暖琥珀虚线。"
+    },
+    {
+      "id": "trail_helix",
+      "category": "trail",
+      "tier": "legendary",
+      "name": "双螺旋光链拖尾",
+      "color": "#38bdf8",
+      "desc": "青粉双股 DNA 螺旋光链缠绕飞驰。"
+    },
+    {
+      "id": "trail_sword",
+      "category": "trail",
+      "tier": "legendary",
+      "name": "太虚剑影拖尾",
+      "color": "#2dd4bf",
+      "desc": "青金飞剑虚影沿着弹道御风同行。"
+    },
+    {
+      "id": "trail_constellation",
+      "category": "trail",
+      "tier": "legendary",
+      "name": "星辰星座拖尾",
+      "color": "#fde047",
+      "desc": "闪耀星点由星轨连线串联成星座长廊。"
+    },
+    {
+      "id": "trail_lightning",
+      "category": "trail",
+      "tier": "epic",
+      "name": "雷霆折线拖尾",
+      "color": "#60a5fa",
+      "desc": "噼啪作响的高压锯齿电弧划破长空。"
+    },
+    {
+      "id": "trail_comet",
+      "category": "trail",
+      "tier": "epic",
+      "name": "炽焰彗星拖尾",
+      "color": "#fb923c",
+      "desc": "拖曳炽烈烈焰慧尾与漫天余烬火星。"
+    },
+    {
+      "id": "trail_sakura",
+      "category": "trail",
+      "tier": "epic",
+      "name": "樱花飘带拖尾",
+      "color": "#f472b6",
+      "desc": "粉嫩花瓣随风沿着弹道翩跹飘散。"
+    },
+    {
+      "id": "trail_void",
+      "category": "trail",
+      "tier": "epic",
+      "name": "暗物质波纹拖尾",
+      "color": "#a855f7",
+      "desc": "脉动扩散的暗紫引力波环贯穿航迹。"
+    },
+    {
+      "id": "trail_feather",
+      "category": "trail",
+      "tier": "rare",
+      "name": "圣光羽翼拖尾",
+      "color": "#fef08a",
+      "desc": "轻盈金白圣光羽毛沿弧线滑落。"
+    },
+    {
+      "id": "vic_goldrain",
+      "category": "victory",
+      "tier": "legendary",
+      "name": "胜利·天降金币雨",
+      "color": "#fde047",
+      "desc": "获胜时全屏飘落璀璨金币与星辉。",
+      "style": "goldrain",
+      "colors": [
+        "#fef08a",
+        "#f59e0b",
+        "#fde047"
+      ]
+    },
+    {
+      "id": "vic_sakura",
+      "category": "victory",
+      "tier": "epic",
+      "name": "胜利·樱花漫天",
+      "color": "#f9a8d4",
+      "desc": "获胜时漫天樱花瓣缓缓飘落。",
+      "style": "sakura",
+      "colors": [
+        "#fbcfe8",
+        "#f472b6",
+        "#fff1f2"
+      ]
+    },
+    {
+      "id": "vic_neon",
+      "category": "victory",
+      "tier": "epic",
+      "name": "胜利·霓虹彩带",
+      "color": "#22d3ee",
+      "desc": "获胜时赛博霓虹彩纸狂欢。",
+      "style": "neon",
+      "colors": [
+        "#22d3ee",
+        "#f472b6",
+        "#a855f7"
+      ]
+    },
+    {
+      "id": "vic_confetti",
+      "category": "victory",
+      "tier": "rare",
+      "name": "胜利·经典彩纸",
+      "color": "#4ade80",
+      "desc": "获胜时明快彩纸庆祝。",
+      "style": "confetti",
+      "colors": [
+        "#4ade80",
+        "#fbbf24",
+        "#38bdf8"
+      ]
+    },
+    {
+      "id": "vic_fireworks",
+      "category": "victory",
+      "tier": "legendary",
+      "name": "胜利·盛世烟花",
+      "color": "#f43f5e",
+      "desc": "获胜时多束绚丽礼花在天际绽放。",
+      "style": "fireworks",
+      "colors": [
+        "#f43f5e",
+        "#fde047",
+        "#38bdf8",
+        "#a855f7",
+        "#4ade80"
+      ]
+    },
+    {
+      "id": "vic_swordrain",
+      "category": "victory",
+      "tier": "legendary",
+      "name": "胜利·太虚万剑",
+      "color": "#2dd4bf",
+      "desc": "获胜时青金剑光如雨从天而降。",
+      "style": "swordrain",
+      "colors": [
+        "#2dd4bf",
+        "#fde68a",
+        "#38bdf8"
+      ]
+    },
+    {
+      "id": "vic_aurora",
+      "category": "victory",
+      "tier": "legendary",
+      "name": "胜利·星河极光",
+      "color": "#22d3ee",
+      "desc": "获胜时极光幕布流淌天际并伴流星雨。",
+      "style": "aurora",
+      "colors": [
+        "#22d3ee",
+        "#a855f7",
+        "#34d399"
+      ]
+    },
+    {
+      "id": "vic_holy",
+      "category": "victory",
+      "tier": "epic",
+      "name": "胜利·圣庭圣光",
+      "color": "#fbbf24",
+      "desc": "获胜时金色圣光柱沐浴全场，光羽升腾。",
+      "style": "holy",
+      "colors": [
+        "#fef08a",
+        "#fbbf24",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "vic_thunder",
+      "category": "victory",
+      "tier": "epic",
+      "name": "胜利·雷霆加冕",
+      "color": "#60a5fa",
+      "desc": "获胜时天穹雷电劈落加冕，电火花飞舞。",
+      "style": "thunder",
+      "colors": [
+        "#60a5fa",
+        "#e0f2fe",
+        "#a855f7"
+      ]
+    },
+    {
+      "id": "vic_snow",
+      "category": "victory",
+      "tier": "rare",
+      "name": "胜利·冰雪初霁",
+      "color": "#bae6fd",
+      "desc": "获胜时晶莹六角雪花轻柔飞舞。",
+      "style": "snow",
+      "colors": [
+        "#e0f2fe",
+        "#bae6fd",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "aura_orbit",
+      "category": "aura",
+      "tier": "legendary",
+      "name": "星环轨道光环",
+      "color": "#38bdf8",
+      "desc": "双层旋转星环轨道与微型浮游卫星环绕战车。",
+      "style": "orbit"
+    },
+    {
+      "id": "aura_bagua",
+      "category": "aura",
+      "tier": "legendary",
+      "name": "太虚八卦剑阵",
+      "color": "#2dd4bf",
+      "desc": "青金浮空飞剑与仙宗阵纹围绕车身运转。",
+      "style": "bagua"
+    },
+    {
+      "id": "aura_wings",
+      "category": "aura",
+      "tier": "legendary",
+      "name": "圣庭炽天使翼",
+      "color": "#fde68a",
+      "desc": "车体背后展开流动的金白圣光能量双翼。",
+      "style": "wings"
+    },
+    {
+      "id": "aura_void",
+      "category": "aura",
+      "tier": "legendary",
+      "name": "黑洞引力光环",
+      "color": "#a855f7",
+      "desc": "暗紫青蓝吸积盘涡旋持续环绕机身。",
+      "style": "void"
+    },
+    {
+      "id": "aura_flame",
+      "category": "aura",
+      "tier": "epic",
+      "name": "烈焰斗气光环",
+      "color": "#fb923c",
+      "desc": "熊熊升腾的橙金战斗斗气包裹战车。",
+      "style": "flame"
+    },
+    {
+      "id": "aura_thunder",
+      "category": "aura",
+      "tier": "epic",
+      "name": "雷霆护盾光环",
+      "color": "#60a5fa",
+      "desc": "跳跃不息的高压闪电球形护盾环绕车身。",
+      "style": "thunder"
+    },
+    {
+      "id": "aura_sakura",
+      "category": "aura",
+      "tier": "epic",
+      "name": "樱花旋风光环",
+      "color": "#f472b6",
+      "desc": "浪漫樱花花瓣绕着战车缓缓盘旋。",
+      "style": "sakura"
+    },
+    {
+      "id": "aura_cyber",
+      "category": "aura",
+      "tier": "epic",
+      "name": "赛博矩阵光环",
+      "color": "#22d3ee",
+      "desc": "全息六边形数据环与像素流持续扫描机身。",
+      "style": "cyber"
+    },
+    {
+      "id": "aura_frost",
+      "category": "aura",
+      "tier": "rare",
+      "name": "寒霜冰晶光环",
+      "color": "#bae6fd",
+      "desc": "多枚冰蓝棱晶围绕战车优雅公转。",
+      "style": "frost"
+    },
+    {
+      "id": "aura_crown",
+      "category": "aura",
+      "tier": "rare",
+      "name": "金色王者光环",
+      "color": "#fbbf24",
+      "desc": "璀璨黄金光圈与闪耀星辉烘托王牌气场。",
+      "style": "crown"
+    },
+    {
+      "id": "imp_supernova",
+      "category": "impact",
+      "tier": "legendary",
+      "name": "命中·超新星十字爆",
+      "color": "#fde047",
+      "desc": "引爆巨型十字星芒与七彩超新星冲击波。",
+      "style": "supernova",
+      "colors": [
+        "#fde047",
+        "#f472b6",
+        "#38bdf8",
+        "#a855f7"
+      ]
+    },
+    {
+      "id": "imp_sword",
+      "category": "impact",
+      "tier": "legendary",
+      "name": "命中·太虚剑阵裂地",
+      "color": "#2dd4bf",
+      "desc": "巨型太虚仙剑自天穹垂直贯落，震开青金气浪。",
+      "style": "sword",
+      "colors": [
+        "#2dd4bf",
+        "#fde68a",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "imp_holy",
+      "category": "impact",
+      "tier": "legendary",
+      "name": "命中·圣庭光柱天罚",
+      "color": "#fbbf24",
+      "desc": "通天金色圣光柱从天而降，地面展开圣庭法阵。",
+      "style": "holy",
+      "colors": [
+        "#fef08a",
+        "#fbbf24",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "imp_void",
+      "category": "impact",
+      "tier": "legendary",
+      "name": "命中·黑洞时空涟漪",
+      "color": "#a855f7",
+      "desc": "暗紫坍缩黑洞吞噬弹着点并荡开引力波纹。",
+      "style": "void",
+      "colors": [
+        "#3b0764",
+        "#a855f7",
+        "#22d3ee"
+      ]
+    },
+    {
+      "id": "imp_thunder",
+      "category": "impact",
+      "tier": "epic",
+      "name": "命中·雷霆天降",
+      "color": "#60a5fa",
+      "desc": "一道刺目苍蓝天雷直劈命中点，炸裂电弧。",
+      "style": "thunder",
+      "colors": [
+        "#60a5fa",
+        "#e0f2fe",
+        "#c084fc"
+      ]
+    },
+    {
+      "id": "imp_cyber",
+      "category": "impact",
+      "tier": "epic",
+      "name": "命中·赛博像素碎裂",
+      "color": "#22d3ee",
+      "desc": "青粉霓虹像素方块向四周崩散并伴随数字故障波。",
+      "style": "cyber",
+      "colors": [
+        "#22d3ee",
+        "#f472b6",
+        "#fde047"
+      ]
+    },
+    {
+      "id": "imp_lava",
+      "category": "impact",
+      "tier": "epic",
+      "name": "命中·熔岩火柱",
+      "color": "#f97316",
+      "desc": "炙热火山熔岩柱冲天而起，火星四溅。",
+      "style": "lava",
+      "colors": [
+        "#dc2626",
+        "#fb923c",
+        "#fde047"
+      ]
+    },
+    {
+      "id": "imp_frost",
+      "category": "impact",
+      "tier": "epic",
+      "name": "命中·霜花绽放",
+      "color": "#bae6fd",
+      "desc": "六瓣晶莹霜花在弹着点极速盛放凝结。",
+      "style": "frost",
+      "colors": [
+        "#e0f2fe",
+        "#7dd3fc",
+        "#38bdf8"
+      ]
+    },
+    {
+      "id": "imp_sakura",
+      "category": "impact",
+      "tier": "rare",
+      "name": "命中·樱吹雪花环",
+      "color": "#f472b6",
+      "desc": "漫天粉白樱花环随爆炸冲击波旋舞绽放。",
+      "style": "sakura",
+      "colors": [
+        "#fbcfe8",
+        "#f472b6",
+        "#fff1f2"
+      ]
+    },
+    {
+      "id": "imp_gold",
+      "category": "impact",
+      "tier": "rare",
+      "name": "命中·黄金星辉爆",
+      "color": "#fbbf24",
+      "desc": "炸裂璀璨金色星辉与金币闪光。",
+      "style": "gold",
+      "colors": [
+        "#fef08a",
+        "#fbbf24",
+        "#f59e0b"
+      ]
+    }
+  ]
+}
